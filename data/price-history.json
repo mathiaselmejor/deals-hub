@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:56:28.114Z",
+  "updatedAt": "2026-11-29T23:39:24.431Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -4222,6 +4222,11 @@
       {
         "date": "2026-11-27",
         "price": 49.98,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-11-29",
+        "price": 49.73,
         "source": "amazon"
       }
     ],
@@ -9181,6 +9186,11 @@
         "date": "2026-11-27",
         "price": 16,
         "source": "amazon"
+      },
+      {
+        "date": "2026-11-29",
+        "price": 16,
+        "source": "amazon"
       }
     ],
     "nordvpn-sub": [
@@ -11985,6 +11995,11 @@
       },
       {
         "date": "2026-11-27",
+        "price": 302.71,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-11-29",
         "price": 302.71,
         "source": "amazon"
       }

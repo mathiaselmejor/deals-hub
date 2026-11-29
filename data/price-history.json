@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:08:59.619Z",
+  "updatedAt": "2026-11-29T13:08:14.233Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -2557,6 +2557,11 @@
         "date": "2026-11-27",
         "price": 31,
         "source": "amazon"
+      },
+      {
+        "date": "2026-11-29",
+        "price": 55,
+        "source": "amazon"
       }
     ],
     "north-face-nuptse": [
@@ -3307,6 +3312,11 @@
         "date": "2026-11-28",
         "price": 56,
         "source": "amazon"
+      },
+      {
+        "date": "2026-11-29",
+        "price": 56,
+        "source": "amazon"
       }
     ],
     "garmin-forerunner-265": [
@@ -3900,6 +3910,11 @@
       {
         "date": "2026-11-27",
         "price": 15,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-11-29",
+        "price": 36.99,
         "source": "amazon"
       }
     ],
@@ -5435,6 +5450,11 @@
       },
       {
         "date": "2026-11-27",
+        "price": 24.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-11-29",
         "price": 24.99,
         "source": "amazon"
       }
@@ -8678,6 +8698,11 @@
       },
       {
         "date": "2026-11-27",
+        "price": 559.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-11-29",
         "price": 559.99,
         "source": "amazon"
       }
@@ -13243,6 +13268,11 @@
       },
       {
         "date": "2026-11-27",
+        "price": 123.14,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-11-29",
         "price": 123.14,
         "source": "amazon"
       }

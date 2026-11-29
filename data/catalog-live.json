@@ -1,5 +1,90 @@
 {
-  "updatedAt": "2026-11-29T05:07:02.284Z",
+  "updatedAt": "2026-11-29T13:06:16.651Z",
   "engineVersion": 1,
-  "products": {}
+  "products": {
+    "levis-501": {
+      "price": 55,
+      "originalPrice": 55,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 74.79,
+          "asin": "B0DNNZ2NMF",
+          "url": "https://www.amazon.es/dp/B0DNNZ2NMF",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "asics-gel-nimbus": {
+      "price": 56,
+      "originalPrice": 179.95,
+      "discount": 69,
+      "offers": {
+        "amazon": {
+          "price": 56,
+          "asin": "B0G2MMBLCB",
+          "url": "https://www.amazon.es/dp/B0G2MMBLCB",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "pelota-futbol-select": {
+      "price": 36.99,
+      "originalPrice": 36.99,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 77.72,
+          "asin": "B0DPRBPZ1R",
+          "url": "https://www.amazon.es/dp/B0DPRBPZ1R",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "aspirador-coche": {
+      "price": 24.99,
+      "originalPrice": 32.95,
+      "discount": 24,
+      "offers": {
+        "amazon": {
+          "price": 24.99,
+          "asin": "B017COMWTS",
+          "url": "https://www.amazon.es/dp/B017COMWTS",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "steam-deck-oled": {
+      "price": 559.99,
+      "originalPrice": 559.99,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 966,
+          "asin": "B0CP2YVFD4",
+          "url": "https://www.amazon.es/dp/B0CP2YVFD4",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "steelseries-arctis-nova-7": {
+      "price": 123.14,
+      "originalPrice": 172.52,
+      "discount": 29,
+      "offers": {
+        "amazon": {
+          "price": 123.14,
+          "asin": "B0FS7L9CK4",
+          "url": "https://www.amazon.es/dp/B0FS7L9CK4",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    }
+  }
 }

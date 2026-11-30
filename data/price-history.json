@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:46:59.482Z",
+  "updatedAt": "2026-11-30T15:05:56.460Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -7472,6 +7472,11 @@
       },
       {
         "date": "2026-11-27",
+        "price": 147.93,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-11-30",
         "price": 147.93,
         "source": "amazon"
       }

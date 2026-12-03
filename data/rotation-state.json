@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-02",
-  "updatedAt": "2026-12-02T14:49:31.151Z",
+  "dayKey": "2026-12-03",
+  "updatedAt": "2026-12-03T03:35:49.793Z",
   "trendingIds": [
-    "termoventilador-ceramico-2000w",
-    "nike-air-force-1",
-    "photobooth-accesorios-30-piezas",
-    "silla-paseo-ligera",
-    "mancuernas-ajustables",
-    "philips-hue-starter",
-    "colchon-emma",
-    "chocolate-valor-surtido-500g",
-    "keychron-k2-pro-teclado-mecanico",
-    "cerave-rutina",
-    "nike-tech-fleece",
-    "pelota-futbol-select",
-    "north-face-nuptse",
-    "pinata-rellenable-unicornio",
-    "monitor-lg-ultragear-27-165hz",
-    "powerbank-magnetica-5000mah",
-    "bufanda-lana-merino",
-    "set-pesas-kettlebell-8kg-12kg"
-  ],
-  "featuredIds": [
-    "toalla-microfibra-playa-xl",
-    "photobooth-accesorios-30-piezas",
+    "termometro-infrarrojos-sin-contacto",
+    "portatil-lenovo",
     "sierra-caladora-black-decker-600w",
     "sprinter-zapatillas",
     "silla-gaming",
-    "soporte-movil-magnetico-ventilacion",
-    "lampara-pie-led-regulable",
-    "linterna-led-coche-recargable"
+    "cafe-grano-especial-1kg",
+    "altavoz-bluetooth-fiesta-40w",
+    "harry-potter-coleccion-7-libros",
+    "organizador-maletero-plegable",
+    "camara-seguridad",
+    "mancuernas-ajustables",
+    "new-balance-574",
+    "the-north-face-borealis-mochila",
+    "amazon-echo-pop-altavoz-alexa",
+    "bolsa-vacio-ropa-6u-bomba",
+    "set-120-rotuladores-alcohol-dual-tip",
+    "audio-technica-at2020usb-microfono",
+    "plancha-vapor-3000w-ceramica"
   ],
-  "dealOfDayId": "termoventilador-ceramico-2000w"
+  "featuredIds": [
+    "mancuernas-ajustables",
+    "tiras-reactivas-glucosa-x50",
+    "garmin-forerunner-265",
+    "robot-cocina-moulinex",
+    "bascula-withings",
+    "kit-emergencia-carretera-65-piezas",
+    "delonghi-dedica",
+    "rodillera-voleibol-padel-pack-2"
+  ],
+  "dealOfDayId": "termometro-infrarrojos-sin-contacto"
 }

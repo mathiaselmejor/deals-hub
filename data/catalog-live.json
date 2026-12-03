@@ -1,5 +1,20 @@
 {
-  "updatedAt": "2026-12-03T03:33:58.732Z",
+  "updatedAt": "2026-12-03T19:13:51.244Z",
   "engineVersion": 1,
-  "products": {}
+  "products": {
+    "camara-seguridad": {
+      "price": 18.17,
+      "originalPrice": 31.99,
+      "discount": 43,
+      "offers": {
+        "amazon": {
+          "price": 18.17,
+          "asin": "B0DS6D837F",
+          "url": "https://www.amazon.es/dp/B0DS6D837F",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    }
+  }
 }

@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-04",
-  "updatedAt": "2026-12-04T12:34:11.109Z",
+  "dayKey": "2026-12-05",
+  "updatedAt": "2026-12-05T00:33:15.820Z",
   "trendingIds": [
-    "mancuernas-ajustables",
-    "purina-pro-plan-gato-3kg",
-    "bascula-withings",
-    "robot-cocina-moulinex",
-    "keychron-k2-pro-teclado-mecanico",
-    "ambientador-coche-difusor-premium",
-    "nordvpn-sub",
-    "alfombrilla-xxl-rgb",
-    "asics-gel-nimbus",
-    "candado-tsa-maleta-4-digitos",
-    "almohada-cervical-memory-foam",
-    "camara-seguridad",
-    "protector-solar-spf50-200ml-pack-x2",
-    "tiras-reactivas-glucosa-x50",
-    "altavoz-bluetooth-fiesta-40w",
-    "nintendo-switch-oled",
-    "cafe-grano-especial-1kg",
-    "bufanda-lana-merino"
-  ],
-  "featuredIds": [
     "radiador-aceite-9-elementos",
     "powerbank-magnetica-5000mah",
     "mancuernas-ajustables",
-    "keychron-k2-pro-teclado-mecanico",
-    "toalla-microfibra-playa-xl",
-    "cerave-rutina",
     "robot-cocina-moulinex",
-    "rodillera-voleibol-padel-pack-2"
+    "photobooth-accesorios-30-piezas",
+    "cerave-rutina",
+    "asics-gel-nimbus",
+    "rodillera-voleibol-padel-pack-2",
+    "organizador-maletero-plegable",
+    "philips-hue-starter",
+    "pinata-rellenable-unicornio",
+    "nike-air-force-1",
+    "barbacoa-weber",
+    "theragun-mini",
+    "silla-gaming",
+    "organizador-cables-escritorio",
+    "toalla-microfibra-playa-xl",
+    "etiquetas-identificacion-maleta-x8"
   ],
-  "dealOfDayId": "mancuernas-ajustables"
+  "featuredIds": [
+    "helices-repuesto-dji-mini-pack",
+    "chocolate-valor-surtido-500g",
+    "cerave-rutina",
+    "theragun-mini",
+    "bascula-withings",
+    "playmobil-city",
+    "levi-s-501-original-vaquero",
+    "oral-b-io9"
+  ],
+  "dealOfDayId": "radiador-aceite-9-elementos"
 }

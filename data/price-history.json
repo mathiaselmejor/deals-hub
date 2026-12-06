@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:26:54.454Z",
+  "updatedAt": "2026-12-06T13:07:07.130Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -13428,6 +13428,11 @@
         "date": "2026-11-30",
         "price": 126.36,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 139.97,
+        "source": "amazon"
       }
     ],
     "steelseries-arctis-nova-7": [
@@ -14817,6 +14822,11 @@
       },
       {
         "date": "2026-11-30",
+        "price": 94.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
         "price": 94.99,
         "source": "amazon"
       }

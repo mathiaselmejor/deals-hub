@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:45:59.778Z",
+  "updatedAt": "2026-12-06T05:26:54.454Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -3150,6 +3150,11 @@
         "date": "2026-12-04",
         "price": 24.95,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 24.95,
+        "source": "amazon"
       }
     ],
     "asics-gel-nimbus": [
@@ -3718,6 +3723,11 @@
       {
         "date": "2026-11-30",
         "price": 128,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 251.59,
         "source": "amazon"
       }
     ],
@@ -5075,6 +5085,11 @@
       },
       {
         "date": "2026-12-01",
+        "price": 88,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
         "price": 88,
         "source": "amazon"
       }
@@ -6862,6 +6877,11 @@
         "date": "2026-11-30",
         "price": 289.99,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 289.99,
+        "source": "amazon"
       }
     ],
     "purificador-xiaomi": [
@@ -7673,6 +7693,11 @@
       {
         "date": "2026-11-30",
         "price": 147.93,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 184.99,
         "source": "amazon"
       }
     ],
@@ -11298,6 +11323,11 @@
         "date": "2026-11-30",
         "price": 516,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 416,
+        "source": "amazon"
       }
     ],
     "motorola-edge-40-neo": [
@@ -11481,6 +11511,11 @@
       {
         "date": "2026-12-04",
         "price": 230,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 247,
         "source": "amazon"
       }
     ],
@@ -13694,6 +13729,11 @@
       {
         "date": "2026-11-30",
         "price": 123.14,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 147.93,
         "source": "amazon"
       }
     ],

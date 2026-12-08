@@ -1,21 +1,7 @@
 {
-  "updatedAt": "2026-12-07T18:11:28.673Z",
+  "updatedAt": "2026-12-08T09:27:45.816Z",
   "engineVersion": 1,
   "products": {
-    "portatil-lenovo": {
-      "price": 649,
-      "originalPrice": 649,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 850,
-          "asin": "B0G59NF4R4",
-          "url": "https://www.amazon.es/dp/B0G59NF4R4",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "barra-sonido-samsung": {
       "price": 230,
       "originalPrice": 1199,
@@ -25,6 +11,20 @@
           "price": 230,
           "asin": "B0F1D9PZ98",
           "url": "https://www.amazon.es/dp/B0F1D9PZ98",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "steelseries-arctis-nova-7": {
+      "price": 140.49,
+      "originalPrice": 172.52,
+      "discount": 19,
+      "offers": {
+        "amazon": {
+          "price": 140.49,
+          "asin": "B0FS7L9CK4",
+          "url": "https://www.amazon.es/dp/B0FS7L9CK4",
           "linkKind": "direct",
           "priceEstimated": false
         }

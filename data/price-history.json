@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:13:36.259Z",
+  "updatedAt": "2026-12-08T09:29:38.341Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -14035,6 +14035,11 @@
         "date": "2026-12-06",
         "price": 147.93,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 140.49,
+        "source": "amazon"
       }
     ],
     "canon-eos-r50-kit-18-45mm": [
@@ -15013,6 +15018,11 @@
       },
       {
         "date": "2026-12-07",
+        "price": 230,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-08",
         "price": 230,
         "source": "amazon"
       }

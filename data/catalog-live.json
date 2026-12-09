@@ -1,16 +1,30 @@
 {
-  "updatedAt": "2026-12-09T09:06:34.949Z",
+  "updatedAt": "2026-12-09T17:45:16.790Z",
   "engineVersion": 1,
   "products": {
-    "crocs-classic": {
-      "price": 21.01,
-      "originalPrice": 49.99,
-      "discount": 58,
+    "garmin-forerunner-265": {
+      "price": 265.36,
+      "originalPrice": 449,
+      "discount": 41,
       "offers": {
         "amazon": {
-          "price": 21.01,
-          "asin": "B0BWHDDH6W",
-          "url": "https://www.amazon.es/dp/B0BWHDDH6W",
+          "price": 265.36,
+          "asin": "B0BS1T9J4Y",
+          "url": "https://www.amazon.es/dp/B0BS1T9J4Y",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "samsung-galaxy-buds3": {
+      "price": 184.99,
+      "originalPrice": 184.99,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 189.26,
+          "asin": "B0G9BBMM6K",
+          "url": "https://www.amazon.es/dp/B0G9BBMM6K",
           "linkKind": "direct",
           "priceEstimated": false
         }

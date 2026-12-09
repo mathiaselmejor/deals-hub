@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-08",
-  "updatedAt": "2026-12-08T22:59:00.912Z",
+  "dayKey": "2026-12-09",
+  "updatedAt": "2026-12-09T09:08:32.402Z",
   "trendingIds": [
-    "barra-sonido-samsung",
-    "fire-tv-stick-4k",
-    "levis-501",
-    "samsung-tv-oled",
-    "cable-hdmi-2-1-3m-8k",
-    "mochila-antirrobo-portatil-15-6",
-    "escalera-aluminio-3-peldanos-plegable",
-    "radiador-aceite-9-elementos",
-    "playmobil-city",
-    "photobooth-accesorios-30-piezas",
-    "the-north-face-borealis-mochila",
-    "cafe-grano-especial-1kg",
-    "kit-emergencia-carretera-65-piezas",
-    "protector-pantalla-cristal-9h-pack-3",
-    "rodillera-voleibol-padel-pack-2",
-    "nintendo-switch-oled",
-    "nike-tech-fleece",
-    "set-120-rotuladores-alcohol-dual-tip"
-  ],
-  "featuredIds": [
-    "barra-sonido-samsung",
+    "philips-hue-starter",
     "keychron-k2-pro-teclado-mecanico",
     "gafas-snorkel-mascara-panorramica",
     "nordvpn-sub",
     "purina-pro-plan-gato-3kg",
     "pelota-futbol-select",
-    "protector-solar-spf50-200ml-pack-x2",
-    "organizador-cables-escritorio"
+    "cable-hdmi-2-1-3m-8k",
+    "organizador-cables-escritorio",
+    "crocs-classic",
+    "the-north-face-borealis-mochila",
+    "helices-repuesto-dji-mini-pack",
+    "oral-b-io9",
+    "anillo-soporte-movil-magsafe",
+    "hot-wheels-pista-looping",
+    "protector-pantalla-cristal-9h-pack-3",
+    "colchon-viscoelastico-135x190-medio",
+    "amazon-echo-pop-altavoz-alexa",
+    "escritorio-elevable-electrico-140cm"
   ],
-  "dealOfDayId": "barra-sonido-samsung"
+  "featuredIds": [
+    "philips-hue-starter",
+    "soporte-portatil-aluminio-ajustable",
+    "cosori-airfryer",
+    "saco-dormir-bebe-invierno",
+    "colchon-viscoelastico-135x190-medio",
+    "aliexpress-buds",
+    "protector-pantalla-cristal-9h-pack-3",
+    "rodillera-voleibol-padel-pack-2"
+  ],
+  "dealOfDayId": "philips-hue-starter"
 }

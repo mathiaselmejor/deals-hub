@@ -1,34 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:45:16.790Z",
+  "updatedAt": "2026-12-10T02:09:52.685Z",
   "engineVersion": 1,
-  "products": {
-    "garmin-forerunner-265": {
-      "price": 265.36,
-      "originalPrice": 449,
-      "discount": 41,
-      "offers": {
-        "amazon": {
-          "price": 265.36,
-          "asin": "B0BS1T9J4Y",
-          "url": "https://www.amazon.es/dp/B0BS1T9J4Y",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "samsung-galaxy-buds3": {
-      "price": 184.99,
-      "originalPrice": 184.99,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 189.26,
-          "asin": "B0G9BBMM6K",
-          "url": "https://www.amazon.es/dp/B0G9BBMM6K",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    }
-  }
+  "products": {}
 }

@@ -1,5 +1,48 @@
 {
-  "updatedAt": "2026-12-10T19:24:06.027Z",
+  "updatedAt": "2026-12-10T21:49:44.934Z",
   "engineVersion": 1,
-  "products": {}
+  "products": {
+    "ninja-airfryer": {
+      "price": 189.99,
+      "originalPrice": 189.99,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 231.4,
+          "asin": "B0CJVNGMFL",
+          "url": "https://www.amazon.es/dp/B0CJVNGMFL",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "monitor-bebe": {
+      "price": 74,
+      "originalPrice": 99.99,
+      "discount": 26,
+      "offers": {
+        "amazon": {
+          "price": 74,
+          "asin": "B09R4SJFDY",
+          "url": "https://www.amazon.es/dp/B09R4SJFDY",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "steelseries-arctis-nova-7": {
+      "price": 120.31,
+      "originalPrice": 172.52,
+      "discount": 30,
+      "offers": {
+        "amazon": {
+          "price": 120.31,
+          "asin": "B0FS7L9CK4",
+          "url": "https://www.amazon.es/dp/B0FS7L9CK4",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    }
+  }
 }

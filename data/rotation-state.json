@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-11",
-  "updatedAt": "2026-12-11T20:38:58.616Z",
+  "dayKey": "2026-12-12",
+  "updatedAt": "2026-12-12T09:05:52.894Z",
   "trendingIds": [
-    "colchon-viscoelastico-135x190-medio",
-    "linterna-led-coche-recargable",
-    "philips-hue-starter",
-    "audio-technica-at2020usb-microfono",
-    "anillo-soporte-movil-magsafe",
-    "nike-tech-fleece",
-    "north-face-nuptse",
-    "gopro-hero12-black",
-    "photobooth-accesorios-30-piezas",
-    "fire-tv-stick-4k",
-    "bombillas-led-pack",
-    "bascula-withings",
-    "keychron-k2-pro-teclado-mecanico",
-    "nintendo-switch-oled",
-    "vendas-kinesiologicas-6-rollos",
-    "cosori-airfryer",
-    "perchas-terciopelo-50-unidades",
-    "comida-hellofresh"
-  ],
-  "featuredIds": [
     "transportin-homologado-iata",
-    "helices-repuesto-dji-mini-pack",
+    "perchas-terciopelo-50-unidades",
     "altavoz-bluetooth-fiesta-40w",
     "mancuernas-ajustables",
     "zalando-gift-card-style",
-    "nike-tech-fleece",
+    "levis-501",
     "keychron-k2-pro-teclado-mecanico",
-    "purina-pro-plan-gato-3kg"
+    "purina-pro-plan-gato-3kg",
+    "barbacoa-weber",
+    "silla-ergonomica-oficina-reposabrazos-4d",
+    "amazon-echo-pop-altavoz-alexa",
+    "nike-air-force-1",
+    "bascula-cocina-digital-5kg",
+    "pampers-premium",
+    "aliexpress-buds",
+    "cafe-grano-especial-1kg",
+    "kettlebell-16kg",
+    "colchon-emma"
   ],
-  "dealOfDayId": "colchon-viscoelastico-135x190-medio"
+  "featuredIds": [
+    "transportin-homologado-iata",
+    "oximetro-pulso-dedo",
+    "cosori-airfryer",
+    "asics-gel-nimbus",
+    "samsung-tv-oled",
+    "hot-wheels-track",
+    "nerf-elite",
+    "set-skincare-coreano-5-pasos"
+  ],
+  "dealOfDayId": "transportin-homologado-iata"
 }

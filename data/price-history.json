@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:01:45.491Z",
+  "updatedAt": "2026-12-14T20:37:42.061Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -4286,6 +4286,11 @@
         "date": "2026-12-13",
         "price": 20,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-14",
+        "price": 36.99,
+        "source": "amazon"
       }
     ],
     "pala-padel-head": [
@@ -7375,6 +7380,11 @@
       },
       {
         "date": "2026-12-13",
+        "price": 289.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-14",
         "price": 289.99,
         "source": "amazon"
       }
@@ -10541,6 +10551,11 @@
       },
       {
         "date": "2026-12-13",
+        "price": 26.59,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-14",
         "price": 26.59,
         "source": "amazon"
       }

@@ -1,5 +1,20 @@
 {
-  "updatedAt": "2026-12-17T21:43:10.452Z",
+  "updatedAt": "2026-12-18T03:39:32.705Z",
   "engineVersion": 1,
-  "products": {}
+  "products": {
+    "pelota-futbol-select": {
+      "price": 36.99,
+      "originalPrice": 36.99,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 79.26,
+          "asin": "B0DPRBPZ1R",
+          "url": "https://www.amazon.es/dp/B0DPRBPZ1R",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    }
+  }
 }

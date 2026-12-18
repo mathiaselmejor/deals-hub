@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:41:35.288Z",
+  "updatedAt": "2026-12-18T10:27:30.130Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -6843,6 +6843,11 @@
         "date": "2026-12-17",
         "price": 111.57,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 111.57,
+        "source": "amazon"
       }
     ],
     "samsung-tv-oled": [
@@ -7715,6 +7720,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 289.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-18",
         "price": 289.99,
         "source": "amazon"
       }
@@ -15166,6 +15176,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 132.22,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-18",
         "price": 132.22,
         "source": "amazon"
       }

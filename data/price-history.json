@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:54:57.975Z",
+  "updatedAt": "2026-12-18T17:17:57.872Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -1732,6 +1732,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 95,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-18",
         "price": 95,
         "source": "amazon"
       }
@@ -3513,6 +3518,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 24.95,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-18",
         "price": 24.95,
         "source": "amazon"
       }
@@ -10220,6 +10230,11 @@
         "date": "2026-12-17",
         "price": 559.99,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 559.99,
+        "source": "amazon"
       }
     ],
     "mochila-viaje-cabin": [
@@ -12031,6 +12046,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 18.18,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-18",
         "price": 18.18,
         "source": "amazon"
       }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:27:14.728Z",
+  "updatedAt": "2026-12-19T20:50:15.718Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -6322,6 +6322,11 @@
         "date": "2026-12-17",
         "price": 32.95,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 32.95,
+        "source": "amazon"
       }
     ],
     "nespresso-vertuo": [
@@ -10811,6 +10816,11 @@
         "date": "2026-12-17",
         "price": 24.99,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 18,
+        "source": "amazon"
       }
     ],
     "nordvpn-sub": [
@@ -14082,6 +14092,11 @@
         "date": "2026-12-17",
         "price": 302.71,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 302.71,
+        "source": "amazon"
       }
     ],
     "amazon-fire-hd-10": [
@@ -15737,6 +15752,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 509.5,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-19",
         "price": 509.5,
         "source": "amazon"
       }

@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-18",
-  "updatedAt": "2026-12-18T21:32:03.400Z",
+  "dayKey": "2026-12-19",
+  "updatedAt": "2026-12-19T03:36:28.745Z",
   "trendingIds": [
-    "juguete-interactivo-perro-iq",
-    "nike-air-force-1",
-    "globos-helio-kit-cumpleanos-50u",
-    "gafas-natacion-anti-vaho-pack-2",
-    "oral-b-io9",
-    "new-balance-574",
-    "oximetro-pulso-dedo",
-    "anillo-soporte-movil-magsafe",
-    "resina-epoxi-transparente-1-5l-kit",
-    "raton-logitech-g502",
-    "nintendo-switch-oled",
-    "crocs-classic",
-    "monitor-lg-ultragear-27-165hz",
-    "levi-s-501-original-vaquero",
-    "guirnalda-led-fiesta-10m",
-    "delonghi-dedica",
-    "zalando-gift-card-style",
-    "vendas-kinesiologicas-6-rollos"
-  ],
-  "featuredIds": [
-    "domestika-cursos",
+    "philips-hue-starter",
     "mancuernas-ajustables",
     "almohada-cervical-memory-foam",
-    "the-north-face-borealis-mochila",
-    "set-skincare-coreano-5-pasos",
+    "radiador-aceite-9-elementos",
+    "colchon-viscoelastico-135x190-medio",
     "nordvpn-sub",
     "organizador-maletero-plegable",
-    "robot-cocina-moulinex"
+    "robot-cocina-moulinex",
+    "vendas-kinesiologicas-6-rollos",
+    "north-face-nuptse",
+    "powerbank-magnetica-5000mah",
+    "playmobil-city",
+    "colchon-emma",
+    "apple-watch-10",
+    "fire-tv-stick-4k",
+    "almohada-cervical-viaje-memory-foam",
+    "helices-repuesto-dji-mini-pack",
+    "oral-b-io9"
   ],
-  "dealOfDayId": "juguete-interactivo-perro-iq"
+  "featuredIds": [
+    "sierra-caladora-black-decker-600w",
+    "purificador-xiaomi",
+    "set-120-rotuladores-alcohol-dual-tip",
+    "mancuernas-ajustables",
+    "levis-501",
+    "sandwichera-grill-2000w",
+    "new-balance-574",
+    "pinata-rellenable-unicornio"
+  ],
+  "dealOfDayId": "philips-hue-starter"
 }

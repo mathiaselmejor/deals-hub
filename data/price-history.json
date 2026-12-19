@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:32:03.405Z",
+  "updatedAt": "2026-12-19T03:36:28.745Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -702,6 +702,11 @@
       {
         "date": "2026-12-17",
         "price": 28.93,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 45.41,
         "source": "amazon"
       }
     ],
@@ -15873,6 +15878,11 @@
         "date": "2026-12-13",
         "price": 378.67,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 196,
+        "source": "amazon"
       }
     ],
     "insta360-x4": [
@@ -16598,6 +16608,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 214,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-19",
         "price": 214,
         "source": "amazon"
       }

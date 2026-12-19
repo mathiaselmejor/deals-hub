@@ -1,24 +1,24 @@
 {
   "dayKey": "2026-12-19",
-  "updatedAt": "2026-12-19T11:24:41.755Z",
+  "updatedAt": "2026-12-19T16:27:14.727Z",
   "trendingIds": [
-    "philips-hue-starter",
+    "barra-sonido-samsung",
     "bascula-withings",
-    "harry-potter-coleccion-7-libros",
-    "gopro-hero12-black",
-    "photobooth-accesorios-30-piezas",
-    "nordvpn-sub",
-    "organizador-maletero-plegable",
-    "colchon-emma",
-    "hot-wheels-pista-looping",
-    "new-balance-574",
-    "powerbank-magnetica-5000mah",
-    "playmobil-city",
-    "robot-cocina-moulinex",
+    "purificador-xiaomi",
+    "hot-wheels-track",
     "toalla-microfibra-playa-xl",
-    "monitor-lg-ultragear-27-165hz",
-    "soporte-movil-magnetico-ventilacion",
-    "pinata-rellenable-unicornio",
+    "the-north-face-borealis-mochila",
+    "transportin-homologado-iata",
+    "robot-cocina-moulinex",
+    "hot-wheels-pista-looping",
+    "north-face-nuptse",
+    "sandwichera-grill-2000w",
+    "sabanas-microfibra-4-piezas",
+    "colchon-emma",
+    "termometro-infrarrojos-sin-contacto",
+    "fire-tv-stick-4k",
+    "picadora-electrica-500w",
+    "vendas-kinesiologicas-6-rollos",
     "oral-b-io9"
   ],
   "featuredIds": [
@@ -28,8 +28,8 @@
     "bascula-withings",
     "levis-501",
     "tabla-planchar-xl-con-soporte",
-    "north-face-nuptse",
+    "new-balance-574",
     "cafe-grano-especial-1kg"
   ],
-  "dealOfDayId": "philips-hue-starter"
+  "dealOfDayId": "barra-sonido-samsung"
 }

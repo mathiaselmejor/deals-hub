@@ -1,20 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:22:44.856Z",
+  "updatedAt": "2026-12-19T16:25:02.602Z",
   "engineVersion": 1,
-  "products": {
-    "raton-logitech-g502": {
-      "price": 31,
-      "originalPrice": 54.99,
-      "discount": 44,
-      "offers": {
-        "amazon": {
-          "price": 31,
-          "asin": "B07W7L4RBX",
-          "url": "https://www.amazon.es/dp/B07W7L4RBX",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    }
-  }
+  "products": {}
 }

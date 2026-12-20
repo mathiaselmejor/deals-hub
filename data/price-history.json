@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:50:15.718Z",
+  "updatedAt": "2026-12-20T03:18:40.917Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -1425,6 +1425,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 18.17,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-20",
         "price": 18.17,
         "source": "amazon"
       }
@@ -9476,6 +9481,11 @@
         "date": "2026-12-17",
         "price": 22.95,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 22.95,
+        "source": "amazon"
       }
     ],
     "zalando-gift-card-style": [
@@ -14861,6 +14871,11 @@
         "date": "2026-12-17",
         "price": 74.86,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 74.5,
+        "source": "amazon"
       }
     ],
     "elgato-wave-3-microfono-usb": [
@@ -15241,6 +15256,11 @@
       },
       {
         "date": "2026-12-19",
+        "price": 132.22,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-20",
         "price": 132.22,
         "source": "amazon"
       }

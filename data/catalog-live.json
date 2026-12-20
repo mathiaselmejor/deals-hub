@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:59:19.952Z",
+  "updatedAt": "2026-12-20T11:29:38.050Z",
   "engineVersion": 1,
   "products": {
     "ninja-airfryer": {
@@ -31,28 +31,14 @@
       }
     },
     "cerave-rutina": {
-      "price": 22,
+      "price": 16,
       "originalPrice": 42.99,
-      "discount": 49,
+      "discount": 63,
       "offers": {
         "amazon": {
-          "price": 22,
+          "price": 16,
           "asin": "B0G8Z5GF3D",
           "url": "https://www.amazon.es/dp/B0G8Z5GF3D",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "airpods-4": {
-      "price": 179,
-      "originalPrice": 179,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 199,
-          "asin": "B0DGHYDYJL",
-          "url": "https://www.amazon.es/dp/B0DGHYDYJL",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -184,13 +170,41 @@
         }
       }
     },
-    "new-balance-574": {
-      "price": 49,
-      "originalPrice": 79.99,
-      "discount": 39,
+    "adidas-samba": {
+      "price": 30,
+      "originalPrice": 84.99,
+      "discount": 65,
       "offers": {
         "amazon": {
-          "price": 49,
+          "price": 30,
+          "asin": "B079YWZYB9",
+          "url": "https://www.amazon.es/dp/B079YWZYB9",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "levis-501": {
+      "price": 50,
+      "originalPrice": 55,
+      "discount": 9,
+      "offers": {
+        "amazon": {
+          "price": 50,
+          "asin": "B0DNNZ2NMF",
+          "url": "https://www.amazon.es/dp/B0DNNZ2NMF",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "new-balance-574": {
+      "price": 48,
+      "originalPrice": 79.99,
+      "discount": 40,
+      "offers": {
+        "amazon": {
+          "price": 48,
           "asin": "B093R4T9BR",
           "url": "https://www.amazon.es/dp/B093R4T9BR",
           "linkKind": "direct",
@@ -241,12 +255,12 @@
       }
     },
     "mancuernas-ajustables": {
-      "price": 27,
+      "price": 21,
       "originalPrice": 199.99,
-      "discount": 86,
+      "discount": 89,
       "offers": {
         "amazon": {
-          "price": 27,
+          "price": 21,
           "asin": "B07BLVML5W",
           "url": "https://www.amazon.es/dp/B07BLVML5W",
           "linkKind": "direct",
@@ -479,12 +493,12 @@
       }
     },
     "apple-watch-10": {
-      "price": 240,
+      "price": 95,
       "originalPrice": 399,
-      "discount": 40,
+      "discount": 76,
       "offers": {
         "amazon": {
-          "price": 240,
+          "price": 95,
           "asin": "B0DW4KHND4",
           "url": "https://www.amazon.es/dp/B0DW4KHND4",
           "linkKind": "direct",
@@ -529,6 +543,20 @@
           "price": 343,
           "asin": "B09CD32DNH",
           "url": "https://www.amazon.es/dp/B09CD32DNH",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "purificador-xiaomi": {
+      "price": 99,
+      "originalPrice": 154.99,
+      "discount": 36,
+      "offers": {
+        "amazon": {
+          "price": 99,
+          "asin": "B09QX6JN98",
+          "url": "https://www.amazon.es/dp/B09QX6JN98",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -702,6 +730,20 @@
         }
       }
     },
+    "playmobil-city": {
+      "price": 21,
+      "originalPrice": 64.99,
+      "discount": 68,
+      "offers": {
+        "amazon": {
+          "price": 21,
+          "asin": "B0BKQX79WM",
+          "url": "https://www.amazon.es/dp/B0BKQX79WM",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
     "cargador-coche-elec": {
       "price": 563,
       "originalPrice": 619.99,
@@ -745,12 +787,12 @@
       }
     },
     "mochila-viaje-cabin": {
-      "price": 43,
+      "price": 44.99,
       "originalPrice": 44.99,
-      "discount": 4,
+      "discount": 0,
       "offers": {
         "amazon": {
-          "price": 43,
+          "price": 69,
           "asin": "B01M7UBL11",
           "url": "https://www.amazon.es/dp/B01M7UBL11",
           "linkKind": "direct",
@@ -801,12 +843,12 @@
       }
     },
     "comida-hellofresh": {
-      "price": 25.91,
+      "price": 25.72,
       "originalPrice": 49.99,
-      "discount": 48,
+      "discount": 49,
       "offers": {
         "amazon": {
-          "price": 25.91,
+          "price": 25.72,
           "asin": "1784724653",
           "url": "https://www.amazon.es/dp/1784724653",
           "linkKind": "direct",
@@ -1019,20 +1061,6 @@
           "price": 85.94,
           "asin": "B09ZLV2531",
           "url": "https://www.amazon.es/dp/B09ZLV2531",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "logitech-c920-hd-pro-webcam": {
-      "price": 70,
-      "originalPrice": 74.5,
-      "discount": 6,
-      "offers": {
-        "amazon": {
-          "price": 70,
-          "asin": "B006H967FA",
-          "url": "https://www.amazon.es/dp/B006H967FA",
           "linkKind": "direct",
           "priceEstimated": false
         }

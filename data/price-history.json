@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:44:04.541Z",
+  "updatedAt": "2026-12-21T11:43:58.215Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -883,7 +883,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 16,
+        "price": 22,
         "source": "amazon"
       }
     ],
@@ -2998,7 +2998,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 15,
+        "price": 34,
         "source": "amazon"
       }
     ],
@@ -3085,7 +3085,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 19,
+        "price": 36,
         "source": "amazon"
       }
     ],
@@ -3266,6 +3266,11 @@
         "date": "2026-12-08",
         "price": 25,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-21",
+        "price": 48,
+        "source": "amazon"
       }
     ],
     "new-balance-574": [
@@ -3351,7 +3356,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 32,
+        "price": 51,
         "source": "amazon"
       }
     ],
@@ -6707,7 +6712,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 32,
+        "price": 37,
         "source": "amazon"
       }
     ],
@@ -7823,7 +7828,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 329,
+        "price": 228,
         "source": "amazon"
       }
     ],
@@ -9961,7 +9966,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 38,
+        "price": 39,
         "source": "amazon"
       }
     ],
@@ -16681,7 +16686,7 @@
       },
       {
         "date": "2026-12-21",
-        "price": 239,
+        "price": 257,
         "source": "amazon"
       }
     ],

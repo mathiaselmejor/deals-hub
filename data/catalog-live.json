@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:39:05.701Z",
+  "updatedAt": "2026-12-21T11:38:42.790Z",
   "engineVersion": 1,
   "products": {
     "ninja-airfryer": {
@@ -31,12 +31,12 @@
       }
     },
     "cerave-rutina": {
-      "price": 16,
+      "price": 22,
       "originalPrice": 42.99,
-      "discount": 63,
+      "discount": 49,
       "offers": {
         "amazon": {
-          "price": 16,
+          "price": 22,
           "asin": "B0G8Z5GF3D",
           "url": "https://www.amazon.es/dp/B0G8Z5GF3D",
           "linkKind": "direct",
@@ -142,27 +142,13 @@
         }
       }
     },
-    "colchon-emma": {
-      "price": 112,
-      "originalPrice": 269,
-      "discount": 58,
-      "offers": {
-        "amazon": {
-          "price": 112,
-          "asin": "B0C85VLXLF",
-          "url": "https://www.amazon.es/dp/B0C85VLXLF",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "adidas-samba": {
-      "price": 15,
+      "price": 34,
       "originalPrice": 84.99,
-      "discount": 82,
+      "discount": 60,
       "offers": {
         "amazon": {
-          "price": 15,
+          "price": 34,
           "asin": "B079YWZYB9",
           "url": "https://www.amazon.es/dp/B079YWZYB9",
           "linkKind": "direct",
@@ -171,12 +157,12 @@
       }
     },
     "levis-501": {
-      "price": 19,
+      "price": 36,
       "originalPrice": 55,
-      "discount": 65,
+      "discount": 35,
       "offers": {
         "amazon": {
-          "price": 19,
+          "price": 36,
           "asin": "B0DNNZ2NMF",
           "url": "https://www.amazon.es/dp/B0DNNZ2NMF",
           "linkKind": "direct",
@@ -184,13 +170,27 @@
         }
       }
     },
-    "new-balance-574": {
-      "price": 32,
-      "originalPrice": 79.99,
-      "discount": 60,
+    "nike-tech-fleece": {
+      "price": 48,
+      "originalPrice": 70,
+      "discount": 31,
       "offers": {
         "amazon": {
-          "price": 32,
+          "price": 48,
+          "asin": "B0DNHSZG1Z",
+          "url": "https://www.amazon.es/dp/B0DNHSZG1Z",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "new-balance-574": {
+      "price": 51,
+      "originalPrice": 79.99,
+      "discount": 36,
+      "offers": {
+        "amazon": {
+          "price": 51,
           "asin": "B093R4T9BR",
           "url": "https://www.amazon.es/dp/B093R4T9BR",
           "linkKind": "direct",
@@ -204,7 +204,7 @@
       "discount": 0,
       "offers": {
         "amazon": {
-          "price": 32.26,
+          "price": 31.96,
           "asin": "B09FCCHNSG",
           "url": "https://www.amazon.es/dp/B09FCCHNSG",
           "linkKind": "direct",
@@ -227,28 +227,14 @@
       }
     },
     "garmin-forerunner-265": {
-      "price": 271.9,
+      "price": 271.89,
       "originalPrice": 449,
       "discount": 39,
       "offers": {
         "amazon": {
-          "price": 271.9,
+          "price": 271.89,
           "asin": "B0BS1T9J4Y",
           "url": "https://www.amazon.es/dp/B0BS1T9J4Y",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "mancuernas-ajustables": {
-      "price": 20,
-      "originalPrice": 199.99,
-      "discount": 90,
-      "offers": {
-        "amazon": {
-          "price": 20,
-          "asin": "B07BLVML5W",
-          "url": "https://www.amazon.es/dp/B07BLVML5W",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -380,20 +366,6 @@
         }
       }
     },
-    "dash-cam-70mai": {
-      "price": 21,
-      "originalPrice": 84.99,
-      "discount": 75,
-      "offers": {
-        "amazon": {
-          "price": 21,
-          "asin": "B0FC68MRZC",
-          "url": "https://www.amazon.es/dp/B0FC68MRZC",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "aspirador-coche": {
       "price": 32.95,
       "originalPrice": 32.95,
@@ -409,12 +381,12 @@
       }
     },
     "nespresso-vertuo": {
-      "price": 32,
+      "price": 37,
       "originalPrice": 84.99,
-      "discount": 62,
+      "discount": 56,
       "offers": {
         "amazon": {
-          "price": 32,
+          "price": 37,
           "asin": "B0FRS4CNYF",
           "url": "https://www.amazon.es/dp/B0FRS4CNYF",
           "linkKind": "direct",
@@ -479,12 +451,12 @@
       }
     },
     "dyson-airwrap": {
-      "price": 329,
+      "price": 228,
       "originalPrice": 479,
-      "discount": 31,
+      "discount": 52,
       "offers": {
         "amazon": {
-          "price": 329,
+          "price": 228,
           "asin": "B0FXXNWXV4",
           "url": "https://www.amazon.es/dp/B0FXXNWXV4",
           "linkKind": "direct",
@@ -633,12 +605,12 @@
       }
     },
     "zalando-gift-card-style": {
-      "price": 38,
+      "price": 39,
       "originalPrice": 84.99,
-      "discount": 55,
+      "discount": 54,
       "offers": {
         "amazon": {
-          "price": 38,
+          "price": 39,
           "asin": "B0D674JDZZ",
           "url": "https://www.amazon.es/dp/B0D674JDZZ",
           "linkKind": "direct",
@@ -688,20 +660,6 @@
         }
       }
     },
-    "playmobil-city": {
-      "price": 21,
-      "originalPrice": 64.99,
-      "discount": 68,
-      "offers": {
-        "amazon": {
-          "price": 21,
-          "asin": "B0BKQX79WM",
-          "url": "https://www.amazon.es/dp/B0BKQX79WM",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "cargador-coche-elec": {
       "price": 563,
       "originalPrice": 619.99,
@@ -725,20 +683,6 @@
           "price": 101,
           "asin": "B01ARVBS3E",
           "url": "https://www.amazon.es/dp/B01ARVBS3E",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "ssd-samsung-990": {
-      "price": 94.99,
-      "originalPrice": 94.99,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 204,
-          "asin": "B0BXX2PBXP",
-          "url": "https://www.amazon.es/dp/B0BXX2PBXP",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -932,7 +876,7 @@
       "discount": 0,
       "offers": {
         "amazon": {
-          "price": 356,
+          "price": 413,
           "asin": "B0DDL1DMZ2",
           "url": "https://www.amazon.es/dp/B0DDL1DMZ2",
           "linkKind": "direct",
@@ -1095,12 +1039,12 @@
       }
     },
     "gopro-hero12-black": {
-      "price": 239,
+      "price": 257,
       "originalPrice": 378.67,
-      "discount": 37,
+      "discount": 32,
       "offers": {
         "amazon": {
-          "price": 239,
+          "price": 257,
           "asin": "B0CF3VVTLG",
           "url": "https://www.amazon.es/dp/B0CF3VVTLG",
           "linkKind": "direct",

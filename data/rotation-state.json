@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-22",
-  "updatedAt": "2026-12-22T22:43:34.004Z",
+  "dayKey": "2026-12-23",
+  "updatedAt": "2026-12-23T04:34:02.232Z",
   "trendingIds": [
-    "soporte-movil-magnetico-ventilacion",
-    "protector-solar-spf50-200ml-pack-x2",
-    "chocolate-valor-surtido-500g",
-    "dash-cam-70mai",
-    "garmin-forerunner-265",
-    "bombillas-led-pack",
-    "linterna-led-coche-recargable",
-    "cinta-correr-plegable",
-    "levis-501",
-    "etiquetas-identificacion-maleta-x8",
-    "cosori-airfryer",
-    "colchon-emma",
-    "pampers-premium",
-    "sensor-inundacion-wifi-3-pack",
-    "keychron-k2-pro-teclado-mecanico",
-    "purina-pro-plan-gato-3kg",
-    "tp-link-tapo-camara-2k-interior",
-    "samsung-tv-oled"
-  ],
-  "featuredIds": [
     "barra-sonido-samsung",
     "zalando-gift-card-style",
-    "set-pesas-kettlebell-8kg-12kg",
-    "monitor-lg-ultragear-27-165hz",
-    "levis-501",
-    "levi-s-501-original-vaquero",
+    "protector-solar-spf50-200ml-pack-x2",
+    "north-face-nuptse",
+    "robot-cocina-moulinex",
+    "oximetro-pulso-dedo",
     "aliexpress-buds",
-    "anillo-soporte-movil-magsafe"
+    "set-pesas-kettlebell-8kg-12kg",
+    "chocolate-valor-surtido-500g",
+    "set-herramientas-jardin-8-piezas",
+    "monitor-lg-ultragear-27-165hz",
+    "fire-tv-stick-4k",
+    "asics-gel-nimbus",
+    "dash-cam-70mai",
+    "delonghi-dedica",
+    "cosori-airfryer",
+    "globos-helio-kit-cumpleanos-50u",
+    "tp-link-tapo-camara-2k-interior"
   ],
-  "dealOfDayId": "soporte-movil-magnetico-ventilacion"
+  "featuredIds": [
+    "colchon-emma",
+    "camara-seguridad",
+    "almohada-cervical-viaje-memory-foam",
+    "termometro-infrarrojos-sin-contacto",
+    "apple-watch-10",
+    "robot-cocina-moulinex",
+    "pelota-futbol-select",
+    "purificador-xiaomi"
+  ],
+  "dealOfDayId": "barra-sonido-samsung"
 }

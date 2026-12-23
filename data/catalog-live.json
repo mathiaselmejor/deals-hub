@@ -1,5 +1,48 @@
 {
-  "updatedAt": "2026-12-23T11:17:42.120Z",
+  "updatedAt": "2026-12-23T12:59:02.579Z",
   "engineVersion": 1,
-  "products": {}
+  "products": {
+    "portatil-lenovo": {
+      "price": 649,
+      "originalPrice": 649,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 846,
+          "asin": "B0G59NF4R4",
+          "url": "https://www.amazon.es/dp/B0G59NF4R4",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "pack-ropa-interior-hanes": {
+      "price": 24.95,
+      "originalPrice": 24.95,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 31.96,
+          "asin": "B09FCCHNSG",
+          "url": "https://www.amazon.es/dp/B09FCCHNSG",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "converse-chuck": {
+      "price": 57,
+      "originalPrice": 57.99,
+      "discount": 2,
+      "offers": {
+        "amazon": {
+          "price": 57,
+          "asin": "B0FDHX693D",
+          "url": "https://www.amazon.es/dp/B0FDHX693D",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    }
+  }
 }

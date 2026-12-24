@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:18:17.707Z",
+  "updatedAt": "2026-12-24T13:07:41.524Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -6862,6 +6862,11 @@
         "date": "2026-12-23",
         "price": 32.95,
         "source": "amazon"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 32.95,
+        "source": "amazon"
       }
     ],
     "nespresso-vertuo": [
@@ -8819,6 +8824,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 29.95,
+        "source": "amazon"
+      },
+      {
+        "date": "2026-12-24",
         "price": 29.95,
         "source": "amazon"
       }

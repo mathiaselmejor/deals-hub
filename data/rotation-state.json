@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-23",
-  "updatedAt": "2026-12-23T22:31:26.088Z",
+  "dayKey": "2026-12-24",
+  "updatedAt": "2026-12-24T04:38:08.390Z",
   "trendingIds": [
-    "barra-sonido-samsung",
-    "sabanas-microfibra-4-piezas",
-    "juguete-interactivo-perro-iq",
-    "north-face-nuptse",
-    "levis-501",
-    "oximetro-pulso-dedo",
-    "crocs-classic",
-    "lampara-pie-led-regulable",
-    "photobooth-accesorios-30-piezas",
-    "harry-potter-coleccion-7-libros",
-    "monitor-lg-ultragear-27-165hz",
-    "fire-tv-stick-4k",
-    "asics-gel-nimbus",
-    "oral-b-io9",
-    "camara-seguridad",
-    "silla-ergonomica-oficina-reposabrazos-4d",
-    "levi-s-501-original-vaquero",
-    "bascula-cocina-digital-5kg"
-  ],
-  "featuredIds": [
     "nintendo-switch-oled",
     "cosori-airfryer",
     "cafe-grano-especial-1kg",
     "amazon-echo-pop-altavoz-alexa",
-    "dash-cam-70mai",
-    "levis-501",
+    "asics-gel-nimbus",
+    "robot-cocina-moulinex",
     "comida-hellofresh",
-    "neceser-viaje-colgante-organizador"
+    "neceser-viaje-colgante-organizador",
+    "set-120-rotuladores-alcohol-dual-tip",
+    "cerave-rutina",
+    "organizador-armario-12-cajones",
+    "fire-tv-stick-4k",
+    "cable-hdmi-2-1-3m-8k",
+    "philips-hue-starter",
+    "the-north-face-borealis-mochila",
+    "tp-link-tapo-camara-2k-interior",
+    "aliexpress-buds",
+    "zalando-gift-card-style"
   ],
-  "dealOfDayId": "barra-sonido-samsung"
+  "featuredIds": [
+    "organizador-maletero-plegable",
+    "adidas-samba",
+    "asics-gel-nimbus",
+    "dash-cam-70mai",
+    "pelota-futbol-select",
+    "almohada-cervical-memory-foam",
+    "bufanda-lana-merino",
+    "fire-tv-stick-4k"
+  ],
+  "dealOfDayId": "nintendo-switch-oled"
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:15:49.893Z",
+  "updatedAt": "2026-12-25T11:25:05.169Z",
   "engineVersion": 1,
   "products": {
     "ninja-airfryer": {
@@ -17,12 +17,12 @@
       }
     },
     "stanley-quencher": {
-      "price": 37.24,
+      "price": 35.37,
       "originalPrice": 46.99,
-      "discount": 21,
+      "discount": 25,
       "offers": {
         "amazon": {
-          "price": 37.24,
+          "price": 35.37,
           "asin": "B0CNTWY3VM",
           "url": "https://www.amazon.es/dp/B0CNTWY3VM",
           "linkKind": "direct",
@@ -31,12 +31,12 @@
       }
     },
     "cerave-rutina": {
-      "price": 22,
+      "price": 21,
       "originalPrice": 42.99,
-      "discount": 49,
+      "discount": 51,
       "offers": {
         "amazon": {
-          "price": 22,
+          "price": 21,
           "asin": "B0G8Z5GF3D",
           "url": "https://www.amazon.es/dp/B0G8Z5GF3D",
           "linkKind": "direct",
@@ -50,7 +50,7 @@
       "discount": 0,
       "offers": {
         "amazon": {
-          "price": 573,
+          "price": 689,
           "asin": "B0GHN3V6BP",
           "url": "https://www.amazon.es/dp/B0GHN3V6BP",
           "linkKind": "direct",
@@ -129,12 +129,12 @@
       }
     },
     "colchon-emma": {
-      "price": 98,
+      "price": 77,
       "originalPrice": 269,
-      "discount": 64,
+      "discount": 71,
       "offers": {
         "amazon": {
-          "price": 98,
+          "price": 77,
           "asin": "B0C85VLXLF",
           "url": "https://www.amazon.es/dp/B0C85VLXLF",
           "linkKind": "direct",
@@ -142,13 +142,27 @@
         }
       }
     },
-    "adidas-samba": {
-      "price": 30,
-      "originalPrice": 84.99,
-      "discount": 65,
+    "nike-air-force-1": {
+      "price": 55,
+      "originalPrice": 75,
+      "discount": 27,
       "offers": {
         "amazon": {
-          "price": 30,
+          "price": 55,
+          "asin": "B08Q8SW7NW",
+          "url": "https://www.amazon.es/dp/B08Q8SW7NW",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "adidas-samba": {
+      "price": 64,
+      "originalPrice": 84.99,
+      "discount": 25,
+      "offers": {
+        "amazon": {
+          "price": 64,
           "asin": "B079YWZYB9",
           "url": "https://www.amazon.es/dp/B079YWZYB9",
           "linkKind": "direct",
@@ -157,12 +171,12 @@
       }
     },
     "levis-501": {
-      "price": 55,
+      "price": 20,
       "originalPrice": 55,
-      "discount": 0,
+      "discount": 64,
       "offers": {
         "amazon": {
-          "price": 82,
+          "price": 20,
           "asin": "B0DNNZ2NMF",
           "url": "https://www.amazon.es/dp/B0DNNZ2NMF",
           "linkKind": "direct",
@@ -185,12 +199,12 @@
       }
     },
     "new-balance-574": {
-      "price": 47,
+      "price": 26,
       "originalPrice": 79.99,
-      "discount": 41,
+      "discount": 67,
       "offers": {
         "amazon": {
-          "price": 47,
+          "price": 26,
           "asin": "B093R4T9BR",
           "url": "https://www.amazon.es/dp/B093R4T9BR",
           "linkKind": "direct",
@@ -213,12 +227,12 @@
       }
     },
     "asics-gel-nimbus": {
-      "price": 63,
+      "price": 80,
       "originalPrice": 179.95,
-      "discount": 65,
+      "discount": 56,
       "offers": {
         "amazon": {
-          "price": 63,
+          "price": 80,
           "asin": "B0G2MMBLCB",
           "url": "https://www.amazon.es/dp/B0G2MMBLCB",
           "linkKind": "direct",
@@ -260,7 +274,7 @@
       "discount": 0,
       "offers": {
         "amazon": {
-          "price": 68.95,
+          "price": 68.99,
           "asin": "B0DNTTDKKB",
           "url": "https://www.amazon.es/dp/B0DNTTDKKB",
           "linkKind": "direct",
@@ -310,6 +324,20 @@
         }
       }
     },
+    "cama-perro-ortopedica": {
+      "price": 44.99,
+      "originalPrice": 44.99,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 70,
+          "asin": "B0GGBJD59H",
+          "url": "https://www.amazon.es/dp/B0GGBJD59H",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
     "monitor-bebe": {
       "price": 87,
       "originalPrice": 99.99,
@@ -338,20 +366,6 @@
         }
       }
     },
-    "lego-classic": {
-      "price": 26,
-      "originalPrice": 42.99,
-      "discount": 40,
-      "offers": {
-        "amazon": {
-          "price": 26,
-          "asin": "B00PY3EYQO",
-          "url": "https://www.amazon.es/dp/B00PY3EYQO",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "nerf-elite": {
       "price": 6,
       "originalPrice": 19.95,
@@ -366,29 +380,29 @@
         }
       }
     },
-    "dash-cam-70mai": {
-      "price": 21,
-      "originalPrice": 84.99,
-      "discount": 75,
-      "offers": {
-        "amazon": {
-          "price": 21,
-          "asin": "B0FC68MRZC",
-          "url": "https://www.amazon.es/dp/B0FC68MRZC",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "aspirador-coche": {
       "price": 32.95,
       "originalPrice": 32.95,
       "discount": 0,
       "offers": {
         "amazon": {
-          "price": 41.95,
+          "price": 41.98,
           "asin": "B017COMWTS",
           "url": "https://www.amazon.es/dp/B017COMWTS",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "nespresso-vertuo": {
+      "price": 39,
+      "originalPrice": 84.99,
+      "discount": 54,
+      "offers": {
+        "amazon": {
+          "price": 39,
+          "asin": "B0FRS4CNYF",
+          "url": "https://www.amazon.es/dp/B0FRS4CNYF",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -417,20 +431,6 @@
           "price": 114,
           "asin": "B06WGTZ874",
           "url": "https://www.amazon.es/dp/B06WGTZ874",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "samsung-tv-oled": {
-      "price": 809,
-      "originalPrice": 1599,
-      "discount": 49,
-      "offers": {
-        "amazon": {
-          "price": 809,
-          "asin": "B0D6RZGC3P",
-          "url": "https://www.amazon.es/dp/B0D6RZGC3P",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -577,12 +577,12 @@
       }
     },
     "mochila-portatil": {
-      "price": 54.99,
+      "price": 53,
       "originalPrice": 54.99,
-      "discount": 0,
+      "discount": 4,
       "offers": {
         "amazon": {
-          "price": 56,
+          "price": 53,
           "asin": "B07KYSH6BS",
           "url": "https://www.amazon.es/dp/B07KYSH6BS",
           "linkKind": "direct",
@@ -688,20 +688,6 @@
         }
       }
     },
-    "playmobil-city": {
-      "price": 52.99,
-      "originalPrice": 52.99,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 54,
-          "asin": "B0BKQX79WM",
-          "url": "https://www.amazon.es/dp/B0BKQX79WM",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "cargador-coche-elec": {
       "price": 563,
       "originalPrice": 619.99,
@@ -753,6 +739,20 @@
           "price": 26,
           "asin": "B0CSHHSVL2",
           "url": "https://www.amazon.es/dp/B0CSHHSVL2",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "aliexpress-buds": {
+      "price": 24.99,
+      "originalPrice": 39.99,
+      "discount": 38,
+      "offers": {
+        "amazon": {
+          "price": 33,
+          "asin": "B0DPXSW5PH",
+          "url": "https://www.amazon.es/dp/B0DPXSW5PH",
           "linkKind": "direct",
           "priceEstimated": false
         }

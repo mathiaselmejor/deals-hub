@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:56:35.987Z",
+  "updatedAt": "2026-12-25T22:23:23.738Z",
   "engineVersion": 1,
   "products": {
     "ninja-airfryer": {
@@ -31,12 +31,12 @@
       }
     },
     "cerave-rutina": {
-      "price": 21,
+      "price": 12,
       "originalPrice": 42.99,
-      "discount": 51,
+      "discount": 72,
       "offers": {
         "amazon": {
-          "price": 21,
+          "price": 12,
           "asin": "B0G8Z5GF3D",
           "url": "https://www.amazon.es/dp/B0G8Z5GF3D",
           "linkKind": "direct",
@@ -53,6 +53,20 @@
           "price": 689,
           "asin": "B0GHN3V6BP",
           "url": "https://www.amazon.es/dp/B0GHN3V6BP",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "silla-gaming": {
+      "price": 152,
+      "originalPrice": 399,
+      "discount": 62,
+      "offers": {
+        "amazon": {
+          "price": 152,
+          "asin": "B0B3RH59X8",
+          "url": "https://www.amazon.es/dp/B0B3RH59X8",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -142,27 +156,13 @@
         }
       }
     },
-    "nike-air-force-1": {
-      "price": 55,
-      "originalPrice": 75,
-      "discount": 27,
-      "offers": {
-        "amazon": {
-          "price": 55,
-          "asin": "B08Q8SW7NW",
-          "url": "https://www.amazon.es/dp/B08Q8SW7NW",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "levis-501": {
-      "price": 55,
+      "price": 36,
       "originalPrice": 55,
-      "discount": 0,
+      "discount": 35,
       "offers": {
         "amazon": {
-          "price": 82,
+          "price": 36,
           "asin": "B0DNNZ2NMF",
           "url": "https://www.amazon.es/dp/B0DNNZ2NMF",
           "linkKind": "direct",
@@ -185,12 +185,12 @@
       }
     },
     "new-balance-574": {
-      "price": 47,
+      "price": 79.99,
       "originalPrice": 79.99,
-      "discount": 41,
+      "discount": 0,
       "offers": {
         "amazon": {
-          "price": 47,
+          "price": 87.91,
           "asin": "B093R4T9BR",
           "url": "https://www.amazon.es/dp/B093R4T9BR",
           "linkKind": "direct",
@@ -213,12 +213,12 @@
       }
     },
     "asics-gel-nimbus": {
-      "price": 80,
+      "price": 79,
       "originalPrice": 179.95,
       "discount": 56,
       "offers": {
         "amazon": {
-          "price": 80,
+          "price": 79,
           "asin": "B0G2MMBLCB",
           "url": "https://www.amazon.es/dp/B0G2MMBLCB",
           "linkKind": "direct",
@@ -296,20 +296,6 @@
         }
       }
     },
-    "purina-pro-plan": {
-      "price": 59.95,
-      "originalPrice": 59.95,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 60,
-          "asin": "B0178JR2UQ",
-          "url": "https://www.amazon.es/dp/B0178JR2UQ",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "cama-perro-ortopedica": {
       "price": 44.99,
       "originalPrice": 44.99,
@@ -339,14 +325,28 @@
       }
     },
     "silla-paseo-ligera": {
-      "price": 115,
+      "price": 149,
       "originalPrice": 149,
-      "discount": 23,
+      "discount": 0,
       "offers": {
         "amazon": {
-          "price": 115,
+          "price": 199,
           "asin": "B0DLWK3LKH",
           "url": "https://www.amazon.es/dp/B0DLWK3LKH",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "lego-classic": {
+      "price": 26,
+      "originalPrice": 42.99,
+      "discount": 40,
+      "offers": {
+        "amazon": {
+          "price": 26,
+          "asin": "B00PY3EYQO",
+          "url": "https://www.amazon.es/dp/B00PY3EYQO",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -361,6 +361,20 @@
           "price": 6,
           "asin": "B09Q8CK8YX",
           "url": "https://www.amazon.es/dp/B09Q8CK8YX",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "dash-cam-70mai": {
+      "price": 21,
+      "originalPrice": 84.99,
+      "discount": 75,
+      "offers": {
+        "amazon": {
+          "price": 21,
+          "asin": "B0FC68MRZC",
+          "url": "https://www.amazon.es/dp/B0FC68MRZC",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -409,12 +423,12 @@
       }
     },
     "barra-sonido-samsung": {
-      "price": 341,
+      "price": 147,
       "originalPrice": 1199,
-      "discount": 72,
+      "discount": 88,
       "offers": {
         "amazon": {
-          "price": 341,
+          "price": 147,
           "asin": "B0F1D9PZ98",
           "url": "https://www.amazon.es/dp/B0F1D9PZ98",
           "linkKind": "direct",
@@ -423,12 +437,12 @@
       }
     },
     "samsung-galaxy-s25": {
-      "price": 701,
+      "price": 799,
       "originalPrice": 799,
-      "discount": 12,
+      "discount": 0,
       "offers": {
         "amazon": {
-          "price": 701,
+          "price": 849,
           "asin": "B0DPXMJNV7",
           "url": "https://www.amazon.es/dp/B0DPXMJNV7",
           "linkKind": "direct",
@@ -437,12 +451,12 @@
       }
     },
     "dyson-airwrap": {
-      "price": 228,
+      "price": 270,
       "originalPrice": 479,
-      "discount": 52,
+      "discount": 44,
       "offers": {
         "amazon": {
-          "price": 228,
+          "price": 270,
           "asin": "B0FXXNWXV4",
           "url": "https://www.amazon.es/dp/B0FXXNWXV4",
           "linkKind": "direct",
@@ -506,20 +520,6 @@
         }
       }
     },
-    "bascula-withings": {
-      "price": 89.99,
-      "originalPrice": 89.99,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 115,
-          "asin": "B0GKB7DYHV",
-          "url": "https://www.amazon.es/dp/B0GKB7DYHV",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "raton-logitech-g502": {
       "price": 41,
       "originalPrice": 54.99,
@@ -549,12 +549,12 @@
       }
     },
     "mochila-portatil": {
-      "price": 53,
+      "price": 52,
       "originalPrice": 54.99,
-      "discount": 4,
+      "discount": 5,
       "offers": {
         "amazon": {
-          "price": 53,
+          "price": 52,
           "asin": "B07KYSH6BS",
           "url": "https://www.amazon.es/dp/B07KYSH6BS",
           "linkKind": "direct",
@@ -688,6 +688,20 @@
         }
       }
     },
+    "ssd-samsung-990": {
+      "price": 82,
+      "originalPrice": 94.99,
+      "discount": 14,
+      "offers": {
+        "amazon": {
+          "price": 82,
+          "asin": "B0BXX2PBXP",
+          "url": "https://www.amazon.es/dp/B0BXX2PBXP",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
     "steam-deck-oled": {
       "price": 559.99,
       "originalPrice": 559.99,
@@ -702,6 +716,20 @@
         }
       }
     },
+    "mochila-viaje-cabin": {
+      "price": 44.99,
+      "originalPrice": 44.99,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 56,
+          "asin": "B01M7UBL11",
+          "url": "https://www.amazon.es/dp/B01M7UBL11",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
     "shein-cupon-style": {
       "price": 19.95,
       "originalPrice": 19.95,
@@ -711,6 +739,20 @@
           "price": 26,
           "asin": "B0CSHHSVL2",
           "url": "https://www.amazon.es/dp/B0CSHHSVL2",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "aliexpress-buds": {
+      "price": 24.99,
+      "originalPrice": 39.99,
+      "discount": 38,
+      "offers": {
+        "amazon": {
+          "price": 33,
+          "asin": "B0DPXSW5PH",
+          "url": "https://www.amazon.es/dp/B0DPXSW5PH",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -744,15 +786,29 @@
         }
       }
     },
-    "sprinter-zapatillas": {
-      "price": 22,
-      "originalPrice": 54.99,
-      "discount": 60,
+    "worten-tv-deal": {
+      "price": 409,
+      "originalPrice": 409,
+      "discount": 0,
       "offers": {
         "amazon": {
-          "price": 22,
-          "asin": "B08D11R67B",
-          "url": "https://www.amazon.es/dp/B08D11R67B",
+          "price": 549,
+          "asin": "B0GTRP9673",
+          "url": "https://www.amazon.es/dp/B0GTRP9673",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "arnes-perro-ruffwear": {
+      "price": 24.99,
+      "originalPrice": 24.99,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 61,
+          "asin": "B0CLB6VL59",
+          "url": "https://www.amazon.es/dp/B0CLB6VL59",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -773,28 +829,14 @@
       }
     },
     "carrefour-robot": {
-      "price": 219,
+      "price": 127,
       "originalPrice": 219,
-      "discount": 0,
+      "discount": 42,
       "offers": {
         "amazon": {
-          "price": 242,
+          "price": 127,
           "asin": "B0FJGFPWSS",
           "url": "https://www.amazon.es/dp/B0FJGFPWSS",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "samsung-galaxy-a55-5g-128gb": {
-      "price": 324.41,
-      "originalPrice": 324.41,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 343,
-          "asin": "B0CYLWTZD1",
-          "url": "https://www.amazon.es/dp/B0CYLWTZD1",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -856,20 +898,6 @@
         }
       }
     },
-    "realme-12-pro-5g": {
-      "price": 259,
-      "originalPrice": 400.37,
-      "discount": 35,
-      "offers": {
-        "amazon": {
-          "price": 259,
-          "asin": "B0CTJ13KZR",
-          "url": "https://www.amazon.es/dp/B0CTJ13KZR",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "nothing-phone-2a": {
       "price": 281.02,
       "originalPrice": 281.02,
@@ -921,20 +949,6 @@
           "price": 87,
           "asin": "B09HM94VDS",
           "url": "https://www.amazon.es/dp/B09HM94VDS",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "keychron-k2-pro-teclado-mecanico": {
-      "price": 69,
-      "originalPrice": 107.42,
-      "discount": 36,
-      "offers": {
-        "amazon": {
-          "price": 69,
-          "asin": "B0BZ8HPT5S",
-          "url": "https://www.amazon.es/dp/B0BZ8HPT5S",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -1025,12 +1039,12 @@
       }
     },
     "gopro-hero12-black": {
-      "price": 245,
+      "price": 244,
       "originalPrice": 378.67,
-      "discount": 35,
+      "discount": 36,
       "offers": {
         "amazon": {
-          "price": 245,
+          "price": 244,
           "asin": "B0CF3VVTLG",
           "url": "https://www.amazon.es/dp/B0CF3VVTLG",
           "linkKind": "direct",

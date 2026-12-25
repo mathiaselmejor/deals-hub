@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:25:05.169Z",
+  "updatedAt": "2026-12-25T12:56:35.987Z",
   "engineVersion": 1,
   "products": {
     "ninja-airfryer": {
@@ -156,27 +156,13 @@
         }
       }
     },
-    "adidas-samba": {
-      "price": 64,
-      "originalPrice": 84.99,
-      "discount": 25,
-      "offers": {
-        "amazon": {
-          "price": 64,
-          "asin": "B079YWZYB9",
-          "url": "https://www.amazon.es/dp/B079YWZYB9",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "levis-501": {
-      "price": 20,
+      "price": 55,
       "originalPrice": 55,
-      "discount": 64,
+      "discount": 0,
       "offers": {
         "amazon": {
-          "price": 20,
+          "price": 82,
           "asin": "B0DNNZ2NMF",
           "url": "https://www.amazon.es/dp/B0DNNZ2NMF",
           "linkKind": "direct",
@@ -185,12 +171,12 @@
       }
     },
     "nike-tech-fleece": {
-      "price": 53,
+      "price": 38,
       "originalPrice": 70,
-      "discount": 24,
+      "discount": 46,
       "offers": {
         "amazon": {
-          "price": 53,
+          "price": 38,
           "asin": "B0DNHSZG1Z",
           "url": "https://www.amazon.es/dp/B0DNHSZG1Z",
           "linkKind": "direct",
@@ -199,12 +185,12 @@
       }
     },
     "new-balance-574": {
-      "price": 26,
+      "price": 47,
       "originalPrice": 79.99,
-      "discount": 67,
+      "discount": 41,
       "offers": {
         "amazon": {
-          "price": 26,
+          "price": 47,
           "asin": "B093R4T9BR",
           "url": "https://www.amazon.es/dp/B093R4T9BR",
           "linkKind": "direct",
@@ -394,20 +380,6 @@
         }
       }
     },
-    "nespresso-vertuo": {
-      "price": 39,
-      "originalPrice": 84.99,
-      "discount": 54,
-      "offers": {
-        "amazon": {
-          "price": 39,
-          "asin": "B0FRS4CNYF",
-          "url": "https://www.amazon.es/dp/B0FRS4CNYF",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "proteina-myprotein": {
       "price": 39.99,
       "originalPrice": 39.99,
@@ -540,7 +512,7 @@
       "discount": 0,
       "offers": {
         "amazon": {
-          "price": 99,
+          "price": 115,
           "asin": "B0GKB7DYHV",
           "url": "https://www.amazon.es/dp/B0GKB7DYHV",
           "linkKind": "direct",
@@ -744,20 +716,6 @@
         }
       }
     },
-    "aliexpress-buds": {
-      "price": 24.99,
-      "originalPrice": 39.99,
-      "discount": 38,
-      "offers": {
-        "amazon": {
-          "price": 33,
-          "asin": "B0DPXSW5PH",
-          "url": "https://www.amazon.es/dp/B0DPXSW5PH",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "nordvpn-sub": {
       "price": 29.99,
       "originalPrice": 49.99,
@@ -800,20 +758,6 @@
         }
       }
     },
-    "arnes-perro-ruffwear": {
-      "price": 24.99,
-      "originalPrice": 24.99,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 61,
-          "asin": "B0CLB6VL59",
-          "url": "https://www.amazon.es/dp/B0CLB6VL59",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "bombillas-led-pack": {
       "price": 17.13,
       "originalPrice": 29.99,
@@ -837,6 +781,20 @@
           "price": 242,
           "asin": "B0FJGFPWSS",
           "url": "https://www.amazon.es/dp/B0FJGFPWSS",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "samsung-galaxy-a55-5g-128gb": {
+      "price": 324.41,
+      "originalPrice": 324.41,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 343,
+          "asin": "B0CYLWTZD1",
+          "url": "https://www.amazon.es/dp/B0CYLWTZD1",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -955,12 +913,12 @@
       }
     },
     "logitech-mx-master-3s": {
-      "price": 85,
+      "price": 87,
       "originalPrice": 96.57,
-      "discount": 12,
+      "discount": 10,
       "offers": {
         "amazon": {
-          "price": 85,
+          "price": 87,
           "asin": "B09HM94VDS",
           "url": "https://www.amazon.es/dp/B09HM94VDS",
           "linkKind": "direct",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:23:23.738Z",
+  "updatedAt": "2026-12-26T04:13:52.398Z",
   "engineVersion": 1,
   "products": {
     "ninja-airfryer": {
@@ -30,43 +30,15 @@
         }
       }
     },
-    "cerave-rutina": {
-      "price": 12,
-      "originalPrice": 42.99,
-      "discount": 72,
-      "offers": {
-        "amazon": {
-          "price": 12,
-          "asin": "B0G8Z5GF3D",
-          "url": "https://www.amazon.es/dp/B0G8Z5GF3D",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "robot-aspirador": {
-      "price": 559,
+      "price": 299,
       "originalPrice": 559,
-      "discount": 0,
+      "discount": 47,
       "offers": {
         "amazon": {
-          "price": 689,
+          "price": 299,
           "asin": "B0GHN3V6BP",
           "url": "https://www.amazon.es/dp/B0GHN3V6BP",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "silla-gaming": {
-      "price": 152,
-      "originalPrice": 399,
-      "discount": 62,
-      "offers": {
-        "amazon": {
-          "price": 152,
-          "asin": "B0B3RH59X8",
-          "url": "https://www.amazon.es/dp/B0B3RH59X8",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -87,12 +59,12 @@
       }
     },
     "camara-seguridad": {
-      "price": 18.17,
+      "price": 27.55,
       "originalPrice": 31.99,
-      "discount": 43,
+      "discount": 14,
       "offers": {
         "amazon": {
-          "price": 18.17,
+          "price": 27.55,
           "asin": "B0DS6D837F",
           "url": "https://www.amazon.es/dp/B0DS6D837F",
           "linkKind": "direct",
@@ -142,13 +114,27 @@
         }
       }
     },
-    "colchon-emma": {
-      "price": 77,
-      "originalPrice": 269,
-      "discount": 71,
+    "teclado-logitech": {
+      "price": 94.99,
+      "originalPrice": 94.99,
+      "discount": 0,
       "offers": {
         "amazon": {
-          "price": 77,
+          "price": 124,
+          "asin": "B07W6JF66R",
+          "url": "https://www.amazon.es/dp/B07W6JF66R",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "colchon-emma": {
+      "price": 98,
+      "originalPrice": 269,
+      "discount": 64,
+      "offers": {
+        "amazon": {
+          "price": 98,
           "asin": "B0C85VLXLF",
           "url": "https://www.amazon.es/dp/B0C85VLXLF",
           "linkKind": "direct",
@@ -157,12 +143,12 @@
       }
     },
     "levis-501": {
-      "price": 36,
+      "price": 20,
       "originalPrice": 55,
-      "discount": 35,
+      "discount": 64,
       "offers": {
         "amazon": {
-          "price": 36,
+          "price": 20,
           "asin": "B0DNNZ2NMF",
           "url": "https://www.amazon.es/dp/B0DNNZ2NMF",
           "linkKind": "direct",
@@ -190,7 +176,7 @@
       "discount": 0,
       "offers": {
         "amazon": {
-          "price": 87.91,
+          "price": 91.98,
           "asin": "B093R4T9BR",
           "url": "https://www.amazon.es/dp/B093R4T9BR",
           "linkKind": "direct",
@@ -255,12 +241,12 @@
       }
     },
     "pala-padel-head": {
-      "price": 64.99,
+      "price": 48.6,
       "originalPrice": 64.99,
-      "discount": 0,
+      "discount": 25,
       "offers": {
         "amazon": {
-          "price": 68.99,
+          "price": 48.6,
           "asin": "B0DNTTDKKB",
           "url": "https://www.amazon.es/dp/B0DNTTDKKB",
           "linkKind": "direct",
@@ -296,27 +282,13 @@
         }
       }
     },
-    "cama-perro-ortopedica": {
-      "price": 44.99,
-      "originalPrice": 44.99,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 70,
-          "asin": "B0GGBJD59H",
-          "url": "https://www.amazon.es/dp/B0GGBJD59H",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "monitor-bebe": {
-      "price": 87,
+      "price": 71,
       "originalPrice": 99.99,
-      "discount": 13,
+      "discount": 29,
       "offers": {
         "amazon": {
-          "price": 87,
+          "price": 71,
           "asin": "B09R4SJFDY",
           "url": "https://www.amazon.es/dp/B09R4SJFDY",
           "linkKind": "direct",
@@ -333,20 +305,6 @@
           "price": 199,
           "asin": "B0DLWK3LKH",
           "url": "https://www.amazon.es/dp/B0DLWK3LKH",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "lego-classic": {
-      "price": 26,
-      "originalPrice": 42.99,
-      "discount": 40,
-      "offers": {
-        "amazon": {
-          "price": 26,
-          "asin": "B00PY3EYQO",
-          "url": "https://www.amazon.es/dp/B00PY3EYQO",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -389,6 +347,20 @@
           "price": 41.98,
           "asin": "B017COMWTS",
           "url": "https://www.amazon.es/dp/B017COMWTS",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "nespresso-vertuo": {
+      "price": 32,
+      "originalPrice": 84.99,
+      "discount": 62,
+      "offers": {
+        "amazon": {
+          "price": 32,
+          "asin": "B0FRS4CNYF",
+          "url": "https://www.amazon.es/dp/B0FRS4CNYF",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -451,12 +423,12 @@
       }
     },
     "dyson-airwrap": {
-      "price": 270,
+      "price": 228,
       "originalPrice": 479,
-      "discount": 44,
+      "discount": 52,
       "offers": {
         "amazon": {
-          "price": 270,
+          "price": 228,
           "asin": "B0FXXNWXV4",
           "url": "https://www.amazon.es/dp/B0FXXNWXV4",
           "linkKind": "direct",
@@ -484,7 +456,7 @@
       "discount": 0,
       "offers": {
         "amazon": {
-          "price": 940,
+          "price": 971,
           "asin": "B08H75RTZ8",
           "url": "https://www.amazon.es/dp/B08H75RTZ8",
           "linkKind": "direct",
@@ -660,6 +632,20 @@
         }
       }
     },
+    "playmobil-city": {
+      "price": 52.99,
+      "originalPrice": 52.99,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 54,
+          "asin": "B0BKQX79WM",
+          "url": "https://www.amazon.es/dp/B0BKQX79WM",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
     "cargador-coche-elec": {
       "price": 563,
       "originalPrice": 619.99,
@@ -683,20 +669,6 @@
           "price": 101,
           "asin": "B01ARVBS3E",
           "url": "https://www.amazon.es/dp/B01ARVBS3E",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
-    "ssd-samsung-990": {
-      "price": 82,
-      "originalPrice": 94.99,
-      "discount": 14,
-      "offers": {
-        "amazon": {
-          "price": 82,
-          "asin": "B0BXX2PBXP",
-          "url": "https://www.amazon.es/dp/B0BXX2PBXP",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -786,20 +758,6 @@
         }
       }
     },
-    "worten-tv-deal": {
-      "price": 409,
-      "originalPrice": 409,
-      "discount": 0,
-      "offers": {
-        "amazon": {
-          "price": 549,
-          "asin": "B0GTRP9673",
-          "url": "https://www.amazon.es/dp/B0GTRP9673",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    },
     "arnes-perro-ruffwear": {
       "price": 24.99,
       "originalPrice": 24.99,
@@ -829,14 +787,28 @@
       }
     },
     "carrefour-robot": {
-      "price": 127,
+      "price": 128,
       "originalPrice": 219,
       "discount": 42,
       "offers": {
         "amazon": {
-          "price": 127,
+          "price": 128,
           "asin": "B0FJGFPWSS",
           "url": "https://www.amazon.es/dp/B0FJGFPWSS",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "samsung-galaxy-a55-5g-128gb": {
+      "price": 324.41,
+      "originalPrice": 324.41,
+      "discount": 0,
+      "offers": {
+        "amazon": {
+          "price": 345,
+          "asin": "B0CYLWTZD1",
+          "url": "https://www.amazon.es/dp/B0CYLWTZD1",
           "linkKind": "direct",
           "priceEstimated": false
         }
@@ -941,14 +913,28 @@
       }
     },
     "logitech-mx-master-3s": {
-      "price": 87,
+      "price": 56,
       "originalPrice": 96.57,
-      "discount": 10,
+      "discount": 42,
       "offers": {
         "amazon": {
-          "price": 87,
+          "price": 56,
           "asin": "B09HM94VDS",
           "url": "https://www.amazon.es/dp/B09HM94VDS",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    },
+    "keychron-k2-pro-teclado-mecanico": {
+      "price": 69,
+      "originalPrice": 107.42,
+      "discount": 36,
+      "offers": {
+        "amazon": {
+          "price": 69,
+          "asin": "B0BZ8HPT5S",
+          "url": "https://www.amazon.es/dp/B0BZ8HPT5S",
           "linkKind": "direct",
           "priceEstimated": false
         }

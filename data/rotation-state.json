@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-25",
-  "updatedAt": "2026-12-25T22:28:37.690Z",
+  "dayKey": "2026-12-26",
+  "updatedAt": "2026-12-26T04:18:50.056Z",
   "trendingIds": [
-    "ambientador-coche-difusor-premium",
-    "monitor-lg-ultragear-27-165hz",
-    "apple-watch-10",
-    "colchon-emma",
-    "camara-seguridad",
-    "almohada-cervical-memory-foam",
-    "linterna-led-coche-recargable",
-    "barbacoa-weber",
-    "nordvpn-sub",
-    "soporte-portatil-aluminio-ajustable",
-    "sandwichera-grill-2000w",
-    "silla-ergonomica-oficina-reposabrazos-4d",
-    "roborock-qrevo-s-robot-aspirador",
-    "zalando-gift-card-style",
-    "asics-gel-nimbus",
-    "harry-potter-coleccion-7-libros",
-    "kit-emergencia-carretera-65-piezas",
-    "carrefour-robot"
-  ],
-  "featuredIds": [
     "barra-sonido-samsung",
     "cinta-correr-plegable",
-    "sabanas-microfibra-4-piezas",
-    "apple-watch-10",
+    "escritorio-elevable-electrico-140cm",
+    "oral-b-io9",
     "domestika-cursos",
-    "colchon-emma",
-    "tiras-reactivas-glucosa-x50",
-    "north-face-nuptse"
+    "cerave-rutina",
+    "purina-pro-plan-gato-3kg",
+    "north-face-nuptse",
+    "termometro-infrarrojos-sin-contacto",
+    "fire-tv-stick-4k",
+    "amazon-echo-pop-altavoz-alexa",
+    "termoventilador-ceramico-2000w",
+    "rodillera-voleibol-padel-pack-2",
+    "philips-hue-starter",
+    "almohada-cervical-memory-foam",
+    "base-carga-inalambrica-magsafe-15w",
+    "dyson-v15-detect-absolute",
+    "radiador-aceite-9-elementos"
   ],
-  "dealOfDayId": "ambientador-coche-difusor-premium"
+  "featuredIds": [
+    "termometro-infrarrojos-sin-contacto",
+    "oral-b-io9",
+    "fire-tv-stick-4k",
+    "nintendo-switch-oled",
+    "barra-sonido-samsung",
+    "nerf-elite",
+    "crocs-classic",
+    "levis-501"
+  ],
+  "dealOfDayId": "barra-sonido-samsung"
 }

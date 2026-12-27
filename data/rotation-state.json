@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-26",
-  "updatedAt": "2026-12-26T21:19:30.340Z",
+  "dayKey": "2026-12-27",
+  "updatedAt": "2026-12-27T03:56:38.083Z",
   "trendingIds": [
-    "mancuernas-ajustables",
-    "hot-wheels-pista-looping",
-    "asics-gel-nimbus",
-    "apple-watch-10",
-    "domestika-cursos",
-    "cerave-rutina",
-    "purina-pro-plan-gato-3kg",
-    "fire-tv-stick-4k",
-    "amazon-echo-pop-altavoz-alexa",
-    "levis-501",
-    "cinta-correr-plegable",
-    "termoventilador-ceramico-2000w",
-    "transportin-homologado-iata",
-    "philips-hue-starter",
-    "protector-solar-spf50-200ml-pack-x2",
-    "saco-dormir-bebe-invierno",
-    "escritorio-elevable-electrico-140cm",
-    "hot-wheels-track"
-  ],
-  "featuredIds": [
-    "amazon-echo-pop-altavoz-alexa",
-    "apple-watch-10",
-    "levis-501",
+    "carrefour-robot",
+    "oral-b-io9",
+    "colchon-emma",
     "nintendo-switch-oled",
-    "mancuernas-ajustables",
+    "barra-sonido-samsung",
     "nerf-elite",
     "sierra-caladora-black-decker-600w",
-    "silla-gaming"
+    "silla-gaming",
+    "helices-repuesto-dji-mini-pack",
+    "cerave-rutina",
+    "monitor-lg-ultragear-27-165hz",
+    "sprinter-zapatillas",
+    "ambientador-coche-difusor-premium",
+    "alfombrilla-xxl-rgb",
+    "anillo-soporte-movil-magsafe",
+    "nordvpn-sub",
+    "pelota-futbol-select",
+    "asics-gel-nimbus"
   ],
-  "dealOfDayId": "mancuernas-ajustables"
+  "featuredIds": [
+    "protector-solar-spf50-200ml-pack-x2",
+    "nerf-elite",
+    "protector-pantalla-cristal-9h-pack-3",
+    "organizador-maletero-plegable",
+    "harry-potter-coleccion-7-libros",
+    "hot-wheels-pista-looping",
+    "alfombrilla-xxl-rgb",
+    "plancha-vapor-3000w-ceramica"
+  ],
+  "dealOfDayId": "carrefour-robot"
 }

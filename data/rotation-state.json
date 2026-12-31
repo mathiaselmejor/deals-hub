@@ -1,35 +1,35 @@
 {
-  "dayKey": "2026-12-30",
-  "updatedAt": "2026-12-30T23:40:31.762Z",
+  "dayKey": "2026-12-31",
+  "updatedAt": "2026-12-31T04:46:13.043Z",
   "trendingIds": [
-    "barra-sonido-samsung",
-    "set-herramientas-jardin-8-piezas",
-    "helices-repuesto-dji-mini-pack",
-    "asics-gel-nimbus",
-    "termoventilador-ceramico-2000w",
-    "picadora-electrica-500w",
-    "audio-technica-at2020usb-microfono",
-    "set-pesas-kettlebell-8kg-12kg",
-    "bufanda-lana-merino",
-    "soporte-portatil-aluminio-ajustable",
-    "robot-aspirador",
-    "mochila-antirrobo-portatil-15-6",
-    "fire-tv-stick-4k",
-    "nintendo-switch-oled",
-    "protector-solar-spf50-200ml-pack-x2",
-    "oximetro-pulso-dedo",
-    "dash-cam-70mai",
-    "aliexpress-buds"
-  ],
-  "featuredIds": [
     "colchon-viscoelastico-135x190-medio",
-    "pampers-premium",
+    "pelota-futbol-select",
     "fire-tv-stick-4k",
     "dash-cam-70mai",
     "levis-501",
     "termometro-infrarrojos-sin-contacto",
-    "candado-tsa-maleta-4-digitos",
-    "set-120-rotuladores-alcohol-dual-tip"
+    "bascula-cocina-digital-5kg",
+    "set-120-rotuladores-alcohol-dual-tip",
+    "picadora-electrica-500w",
+    "tabla-planchar-xl-con-soporte",
+    "tp-link-tapo-camara-2k-interior",
+    "soporte-portatil-aluminio-ajustable",
+    "roborock-qrevo-s-robot-aspirador",
+    "aliexpress-buds",
+    "base-carga-inalambrica-magsafe-15w",
+    "vendas-kinesiologicas-6-rollos",
+    "robot-cocina-moulinex",
+    "pampers-premium"
   ],
-  "dealOfDayId": "barra-sonido-samsung"
+  "featuredIds": [
+    "mancuernas-ajustables",
+    "cerave-rutina",
+    "termometro-infrarrojos-sin-contacto",
+    "tiras-reactivas-glucosa-x50",
+    "dash-cam-70mai",
+    "powerbank-magnetica-5000mah",
+    "nordvpn-sub",
+    "perchas-terciopelo-50-unidades"
+  ],
+  "dealOfDayId": "colchon-viscoelastico-135x190-medio"
 }

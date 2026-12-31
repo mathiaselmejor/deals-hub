@@ -1,20 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:47:16.968Z",
+  "updatedAt": "2026-12-31T23:03:00.162Z",
   "engineVersion": 1,
-  "products": {
-    "samsung-galaxy-s25": {
-      "price": 701,
-      "originalPrice": 799,
-      "discount": 12,
-      "offers": {
-        "amazon": {
-          "price": 701,
-          "asin": "B0DPXMJNV7",
-          "url": "https://www.amazon.es/dp/B0DPXMJNV7",
-          "linkKind": "direct",
-          "priceEstimated": false
-        }
-      }
-    }
-  }
+  "products": {}
 }

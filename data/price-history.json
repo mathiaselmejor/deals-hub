@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:24:22.444Z",
+  "updatedAt": "2027-01-01T23:14:18.641Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -405,6 +405,11 @@
       {
         "date": "2026-12-29",
         "price": 189.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 123,
         "source": "amazon"
       }
     ],
@@ -990,6 +995,11 @@
         "date": "2026-12-29",
         "price": 22,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 21,
+        "source": "amazon"
       }
     ],
     "airpods-4": [
@@ -1321,6 +1331,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 26.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 26.99,
         "source": "amazon"
       }
@@ -1722,6 +1737,11 @@
         "date": "2026-12-29",
         "price": 18.17,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 28.25,
+        "source": "amazon"
       }
     ],
     "maleta-cabina": [
@@ -2082,6 +2102,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 95,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 95,
         "source": "amazon"
       }
@@ -2511,6 +2536,11 @@
         "date": "2026-12-29",
         "price": 649,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 649,
+        "source": "amazon"
       }
     ],
     "cosori-airfryer": [
@@ -2853,6 +2883,11 @@
         "date": "2026-12-29",
         "price": 74.37,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 74.37,
+        "source": "amazon"
       }
     ],
     "teclado-logitech": [
@@ -3139,6 +3174,11 @@
         "date": "2026-12-29",
         "price": 77,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 77,
+        "source": "amazon"
       }
     ],
     "iphone-16": [
@@ -3313,6 +3353,11 @@
         "date": "2026-12-29",
         "price": 75,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 75,
+        "source": "amazon"
       }
     ],
     "adidas-samba": [
@@ -3399,6 +3444,11 @@
       {
         "date": "2026-12-25",
         "price": 64,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 41,
         "source": "amazon"
       }
     ],
@@ -3505,6 +3555,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 20,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 20,
         "source": "amazon"
       }
@@ -3726,6 +3781,11 @@
         "date": "2026-12-29",
         "price": 70,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 70,
+        "source": "amazon"
       }
     ],
     "new-balance-574": [
@@ -3847,6 +3907,11 @@
       {
         "date": "2026-12-29",
         "price": 48,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 62.98,
         "source": "amazon"
       }
     ],
@@ -4225,6 +4290,11 @@
         "date": "2026-12-29",
         "price": 24.95,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 24.95,
+        "source": "amazon"
       }
     ],
     "asics-gel-nimbus": [
@@ -4556,6 +4626,11 @@
       {
         "date": "2026-12-29",
         "price": 45,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 52,
         "source": "amazon"
       }
     ],
@@ -4944,6 +5019,11 @@
         "date": "2026-12-31",
         "price": 261,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 265,
+        "source": "amazon"
       }
     ],
     "pelota-futbol-select": [
@@ -5314,6 +5394,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 20,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 20,
         "source": "amazon"
       }
@@ -5703,6 +5788,11 @@
         "date": "2026-12-29",
         "price": 47.93,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 48.75,
+        "source": "amazon"
       }
     ],
     "bici-estatica": [
@@ -5955,6 +6045,11 @@
         "date": "2026-12-29",
         "price": 125,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 125,
+        "source": "amazon"
       }
     ],
     "tienda-campana-quechua": [
@@ -6090,6 +6185,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 79.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 79.99,
         "source": "amazon"
       }
@@ -6406,6 +6506,11 @@
         "date": "2026-12-29",
         "price": 59.95,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 59.95,
+        "source": "amazon"
       }
     ],
     "cama-perro-ortopedica": [
@@ -6521,6 +6626,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 44.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 44.99,
         "source": "amazon"
       }
@@ -6772,6 +6882,11 @@
         "date": "2026-12-29",
         "price": 71,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 71,
+        "source": "amazon"
       }
     ],
     "silla-paseo-ligera": [
@@ -6904,6 +7019,11 @@
         "date": "2026-12-26",
         "price": 149,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 102,
+        "source": "amazon"
       }
     ],
     "lego-classic": [
@@ -6989,6 +7109,11 @@
       },
       {
         "date": "2026-12-25",
+        "price": 26,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 26,
         "source": "amazon"
       }
@@ -7162,6 +7287,11 @@
       {
         "date": "2026-12-29",
         "price": 18,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 8,
         "source": "amazon"
       }
     ],
@@ -7567,6 +7697,11 @@
         "date": "2026-12-29",
         "price": 32.95,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 32.95,
+        "source": "amazon"
       }
     ],
     "nespresso-vertuo": [
@@ -7692,6 +7827,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 32,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 32,
         "source": "amazon"
       }
@@ -7829,6 +7969,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 39.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 39.99,
         "source": "amazon"
       }
@@ -8233,6 +8378,11 @@
         "date": "2026-12-30",
         "price": 114.88,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 114.88,
+        "source": "amazon"
       }
     ],
     "samsung-tv-oled": [
@@ -8563,6 +8713,11 @@
       {
         "date": "2026-12-31",
         "price": 701,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 799,
         "source": "amazon"
       }
     ],
@@ -8960,6 +9115,11 @@
         "date": "2026-12-29",
         "price": 479,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 362,
+        "source": "amazon"
       }
     ],
     "monitor-27-gaming": [
@@ -9262,6 +9422,11 @@
         "date": "2026-12-29",
         "price": 289.99,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 115,
+        "source": "amazon"
       }
     ],
     "purificador-xiaomi": [
@@ -9357,6 +9522,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 123,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 123,
         "source": "amazon"
       }
@@ -9721,6 +9891,11 @@
         "date": "2026-12-29",
         "price": 29.95,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 29.95,
+        "source": "amazon"
       }
     ],
     "theragun-mini": [
@@ -9965,6 +10140,11 @@
         "date": "2026-12-29",
         "price": 89.99,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 84,
+        "source": "amazon"
       }
     ],
     "raton-logitech-g502": [
@@ -10090,6 +10270,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 41,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 41,
         "source": "amazon"
       }
@@ -10404,6 +10589,11 @@
         "date": "2026-12-29",
         "price": 156.2,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 156.2,
+        "source": "amazon"
       }
     ],
     "mochila-portatil": [
@@ -10564,6 +10754,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 54.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 54.99,
         "source": "amazon"
       }
@@ -11032,6 +11227,11 @@
         "date": "2026-12-29",
         "price": 23.08,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 23.08,
+        "source": "amazon"
       }
     ],
     "converse-chuck": [
@@ -11366,6 +11566,11 @@
         "date": "2026-12-29",
         "price": 22.95,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 22.95,
+        "source": "amazon"
       }
     ],
     "zalando-gift-card-style": [
@@ -11462,6 +11667,11 @@
       {
         "date": "2026-12-29",
         "price": 40,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 43,
         "source": "amazon"
       }
     ],
@@ -11600,6 +11810,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 33,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 33,
         "source": "amazon"
       }
@@ -11751,6 +11966,11 @@
         "date": "2026-12-29",
         "price": 19,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 19,
+        "source": "amazon"
       }
     ],
     "perfume-armani": [
@@ -11886,6 +12106,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 62,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 62,
         "source": "amazon"
       }
@@ -12174,6 +12399,11 @@
         "date": "2026-12-29",
         "price": 563,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 563,
+        "source": "amazon"
       }
     ],
     "robot-cocina-moulinex": [
@@ -12443,6 +12673,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 559.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 559.99,
         "source": "amazon"
       }
@@ -12727,6 +12962,11 @@
         "date": "2026-12-29",
         "price": 44.99,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 44.99,
+        "source": "amazon"
       }
     ],
     "shein-cupon-style": [
@@ -12862,6 +13102,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 19.95,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 19.95,
         "source": "amazon"
       }
@@ -14022,6 +14267,11 @@
         "date": "2026-12-29",
         "price": 48,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 52,
+        "source": "amazon"
       }
     ],
     "worten-tv-deal": [
@@ -14097,6 +14347,11 @@
       },
       {
         "date": "2026-12-25",
+        "price": 409,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 409,
         "source": "amazon"
       }
@@ -14234,6 +14489,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 12,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 12,
         "source": "amazon"
       }
@@ -14628,6 +14888,11 @@
         "date": "2026-12-29",
         "price": 20.44,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 18.18,
+        "source": "amazon"
       }
     ],
     "carrefour-robot": [
@@ -14930,6 +15195,11 @@
         "date": "2026-12-29",
         "price": 125,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 129,
+        "source": "amazon"
       }
     ],
     "samsung-galaxy-a55-5g-128gb": [
@@ -15056,6 +15326,11 @@
       {
         "date": "2026-12-29",
         "price": 324.41,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 307,
         "source": "amazon"
       }
     ],
@@ -15284,6 +15559,11 @@
         "date": "2026-12-29",
         "price": 270.16,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 199,
+        "source": "amazon"
       }
     ],
     "google-pixel-8a": [
@@ -15445,6 +15725,11 @@
       {
         "date": "2026-12-29",
         "price": 354,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 329,
         "source": "amazon"
       }
     ],
@@ -15681,6 +15966,11 @@
       },
       {
         "date": "2026-12-30",
+        "price": 657.99,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 657.99,
         "source": "amazon"
       }
@@ -15942,6 +16232,11 @@
         "date": "2026-12-30",
         "price": 324.41,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 324.41,
+        "source": "amazon"
       }
     ],
     "realme-12-pro-5g": [
@@ -16118,6 +16413,11 @@
       {
         "date": "2026-12-29",
         "price": 371,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 351,
         "source": "amazon"
       }
     ],
@@ -16506,6 +16806,11 @@
         "date": "2026-12-29",
         "price": 281.02,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 281.02,
+        "source": "amazon"
       }
     ],
     "ipad-10-9-2024-64gb-wifi": [
@@ -16845,6 +17150,11 @@
         "date": "2026-12-26",
         "price": 487.17,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 487.17,
+        "source": "amazon"
       }
     ],
     "lenovo-tab-p12": [
@@ -17075,6 +17385,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 302.71,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 302.71,
         "source": "amazon"
       }
@@ -17384,6 +17699,11 @@
       {
         "date": "2026-12-29",
         "price": 86,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 84,
         "source": "amazon"
       }
     ],
@@ -17822,6 +18142,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 74.86,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 74.86,
         "source": "amazon"
       }
@@ -18378,6 +18703,11 @@
         "date": "2026-12-29",
         "price": 132.22,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 132.22,
+        "source": "amazon"
       }
     ],
     "steelseries-arctis-nova-7": [
@@ -18755,6 +19085,11 @@
         "date": "2026-12-29",
         "price": 116.11,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 116.11,
+        "source": "amazon"
       }
     ],
     "canon-eos-r50-kit-18-45mm": [
@@ -18886,6 +19221,11 @@
       {
         "date": "2026-12-29",
         "price": 508,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 623,
         "source": "amazon"
       }
     ],
@@ -19034,6 +19374,11 @@
         "date": "2026-12-31",
         "price": 509.5,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 509.5,
+        "source": "amazon"
       }
     ],
     "dji-osmo-pocket-3": [
@@ -19149,6 +19494,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 453,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 453,
         "source": "amazon"
       }
@@ -19282,6 +19632,11 @@
       {
         "date": "2026-12-28",
         "price": 244,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 378.67,
         "source": "amazon"
       }
     ],
@@ -20080,6 +20435,11 @@
         "date": "2026-12-30",
         "price": 114,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 118,
+        "source": "amazon"
       }
     ],
     "arenero-gatos-automatico": [
@@ -20538,6 +20898,11 @@
         "date": "2026-12-29",
         "price": 99.99,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 99.99,
+        "source": "amazon"
       }
     ],
     "oral-b-io9": [
@@ -20634,6 +20999,11 @@
       {
         "date": "2026-12-29",
         "price": 76,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 75,
         "source": "amazon"
       }
     ],

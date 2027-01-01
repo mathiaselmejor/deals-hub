@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:25:44.003Z",
+  "updatedAt": "2027-01-01T14:24:22.444Z",
   "products": {
     "ninja-airfryer": [
       {
@@ -796,6 +796,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 35.37,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 35.37,
         "source": "amazon"
       }
@@ -11204,6 +11209,11 @@
         "date": "2026-12-29",
         "price": 57,
         "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
+        "price": 57,
+        "source": "amazon"
       }
     ],
     "casio-a168": [
@@ -13873,6 +13883,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 25.91,
+        "source": "amazon"
+      },
+      {
+        "date": "2027-01-01",
         "price": 25.91,
         "source": "amazon"
       }

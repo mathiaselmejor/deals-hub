@@ -1,35 +1,35 @@
 {
-  "dayKey": "2027-01-01",
-  "updatedAt": "2027-01-01T23:14:18.640Z",
+  "dayKey": "2027-01-02",
+  "updatedAt": "2027-01-02T04:34:31.288Z",
   "trendingIds": [
-    "barra-sonido-samsung",
-    "mochila-antirrobo-portatil-15-6",
-    "hot-wheels-track",
-    "candado-tsa-maleta-4-digitos",
-    "colchon-emma",
-    "oximetro-pulso-dedo",
-    "amazon-echo-pop-altavoz-alexa",
-    "fire-tv-stick-4k",
-    "comida-hellofresh",
-    "zalando-gift-card-style",
+    "keychron-k2-pro-teclado-mecanico",
     "monitor-lg-ultragear-27-165hz",
-    "escritorio-elevable-electrico-140cm",
-    "vendas-kinesiologicas-6-rollos",
-    "juguete-interactivo-perro-iq",
-    "pinata-rellenable-unicornio",
-    "the-north-face-borealis-mochila",
-    "protector-pantalla-cristal-9h-pack-3",
-    "cafe-grano-especial-1kg"
-  ],
-  "featuredIds": [
-    "audio-technica-at2020usb-microfono",
-    "north-face-nuptse",
-    "escritorio-elevable-electrico-140cm",
-    "cafe-grano-especial-1kg",
+    "set-120-rotuladores-alcohol-dual-tip",
+    "saco-dormir-bebe-invierno",
     "harry-potter-coleccion-7-libros",
     "delonghi-dedica",
-    "robot-cocina-moulinex",
-    "helices-repuesto-dji-mini-pack"
+    "colchon-emma",
+    "helices-repuesto-dji-mini-pack",
+    "bufanda-lana-merino",
+    "pampers-premium",
+    "linterna-led-coche-recargable",
+    "carrefour-robot",
+    "zalando-gift-card-style",
+    "audio-technica-at2020usb-microfono",
+    "levis-501",
+    "protector-pantalla-cristal-9h-pack-3",
+    "comida-hellofresh",
+    "amazon-echo-pop-altavoz-alexa"
   ],
-  "dealOfDayId": "barra-sonido-samsung"
+  "featuredIds": [
+    "picadora-electrica-500w",
+    "keychron-k2-pro-teclado-mecanico",
+    "mancuernas-ajustables",
+    "nordvpn-sub",
+    "bufanda-lana-merino",
+    "soporte-movil-magnetico-ventilacion",
+    "oral-b-io9",
+    "nintendo-switch-oled"
+  ],
+  "dealOfDayId": "keychron-k2-pro-teclado-mecanico"
 }

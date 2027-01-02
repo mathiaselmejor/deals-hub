@@ -1,5 +1,20 @@
 {
-  "updatedAt": "2027-01-02T04:32:33.350Z",
+  "updatedAt": "2027-01-02T11:13:45.219Z",
   "engineVersion": 1,
-  "products": {}
+  "products": {
+    "dyson-airwrap": {
+      "price": 362,
+      "originalPrice": 479,
+      "discount": 24,
+      "offers": {
+        "amazon": {
+          "price": 362,
+          "asin": "B0FXXNWXV4",
+          "url": "https://www.amazon.es/dp/B0FXXNWXV4",
+          "linkKind": "direct",
+          "priceEstimated": false
+        }
+      }
+    }
+  }
 }
